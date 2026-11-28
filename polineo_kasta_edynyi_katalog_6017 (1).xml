@@ -25404,7 +25404,7 @@ pH - 2,3 ± 1
     <param name="Колір">Чорний</param>
     <param name="Матеріал" unit="">Полиетилен</param>
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>M 20301</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533724354" available="true">
+  <offer id="533724354" available="false">
     <url>https://polineo.in.ua/ua/p533724354-tualetnij-papir-panda.html</url>
     <price>281.12</price>
     <currencyId>UAH</currencyId>
@@ -25449,7 +25449,7 @@ pH - 2,3 ± 1
 Купити Туалетний папір в Алчевськ, Біла Церква, Бориспіль, Бровари, Вінниця, Дніпродзержинськ, Дніпропетровськ, Донецьк, Євпаторія, Житомир, Запоріжжя, Івано-Франківськ, Іллічівськ, Кам'янець-Подільський, Київ, Кіровоград, Кременчук, Кривий Ріг, Луганськ, Луцьк, Львів, Маріуполь, Мелітополь, Мукачево, Миколаїв, Нікополь, Одеса, Полтава, Рівне, Севастополь, Сімферополь, Суми, Тернопіль, Ужгород, Умань, Феодосія, Харків, Херсон, Хмельницький, Черкаси, Чернігів, Чернівці, Ялта</description>
     <param name="Кількість шарів">Багатошарова</param>
     <param name="Колір">Білий</param>
-  <param name="Розмір">-</param><article>PandaA</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>PandaA</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533724357" available="true">
     <url>https://polineo.in.ua/ua/p533724357-dozator-mila-pini.html</url>
     <price>2899.05</price>
