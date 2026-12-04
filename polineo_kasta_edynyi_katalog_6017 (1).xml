@@ -20479,9 +20479,9 @@ pH - 2,8 ± 1
     <param name="Тип дозатора" unit="">Кнопочный, наливной</param>
     <param name="Цвет / Покрытие" unit="">Хром (полированное)</param>
   <param name="Колір">Нержавіюча сталь</param><param name="Розмір">-</param><article>CJ-1008-I</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533723822" available="true">
+  <offer id="533723822" available="false">
     <url>https://polineo.in.ua/ua/p533723822-rukoyatka-alyuminiyeva-teleskopichna.html</url>
-    <price>1828.54</price>
+    <price>1938.98</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341960</categoryId>
     <picture>https://images.prom.ua/7045731285_rukoyatka-alyuminiyeva-teleskopichna.jpg</picture>
@@ -20510,7 +20510,7 @@ pH - 2,8 ± 1
     <param name="Телескопическая штанга" unit="">Да</param>
     <param name="Матеріал" unit="">Алюминий</param>
     <param name="Страна происхождения" unit="">Турция</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TUS280</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TUS280</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533723830" available="true">
     <url>https://polineo.in.ua/ua/p533723830-mop-kishenyami-dlya.html</url>
     <price>965.10</price>
@@ -24565,7 +24565,7 @@ pH - 9,9 ± 1
   <param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>MYK502</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533724247" available="false">
     <url>https://polineo.in.ua/ua/p533724247-rukoyatka-alyuminiyeva-teleskopichna.html</url>
-    <price>3363.40</price>
+    <price>4016.00</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341960</categoryId>
     <picture>https://images.prom.ua/7045731018_rukoyatka-alyuminiyeva-teleskopichna.jpg</picture>
@@ -27834,7 +27834,7 @@ pH - 10,4 ± 1
   <param name="Колір">Комбінований</param><param name="Розмір">75 см</param><article>MYE506</article><stock_quantity>50</stock_quantity></offer>
   <offer id="583394809" available="false">
     <url>https://polineo.in.ua/ua/p583394809-rukoyatka-alyuminiyeva-teleskopichna.html</url>
-    <price>2793.63</price>
+    <price>3250.45</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341960</categoryId>
     <picture>https://images.prom.ua/7045731162_rukoyatka-alyuminiyeva-teleskopichna.jpg</picture>
@@ -52481,7 +52481,7 @@ Persil Expert має найкращу формулу у своїй історі�
     <vendorCode>FairyE</vendorCode>
     <description>Засіб для миття посуду Fairy - відмінне співвідношення ціни і якості. Fairy чудово справляється з жирними забрудненнями навіть на таких складних поверхнях, як рифлена сковорідка, пластиковий контейнер, ручки каструль. Fairy дає рясну і стійку піну. Розчиняє жир навіть в холодній воді. М'який для рук.</description>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>FairyE</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="925077520" available="true">
+  <offer id="925077520" available="false">
     <url>https://polineo.in.ua/ua/p925077520-ekologichnij-balzam-freken.html</url>
     <price>204.57</price>
     <currencyId>UAH</currencyId>
@@ -52493,7 +52493,7 @@ Persil Expert має найкращу формулу у своїй історі�
     <vendor>Фрекен Бок</vendor>
     <vendorCode>Фрекен Бок</vendorCode>
     <description>Безпечний екологічний засіб для миття посуду ефективно діє як у гарячій, так і в холодній воді. Ідеально миє посуд до блиску. Шкіра рук залишається гладенькою і ніжною завдяки гліцерину, масла Ромашки і вітаміну Е. Масло Ромашки має антибактеріальний ефект. Після використання компоненти кошти швидко розпадаються на біологічні складові. Нейтральний pH. Не тестується на тваринах.</description>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Фрекен Бок</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Фрекен Бок</article><stock_quantity>0</stock_quantity></offer>
   <offer id="926918155" available="false">
     <url>https://polineo.in.ua/ua/p926918155-ekologichnij-zasib-freken.html</url>
     <price>204.57</price>
@@ -52507,7 +52507,7 @@ Persil Expert має найкращу формулу у своїй історі�
     <vendorCode>Фрекен Бок</vendorCode>
     <description>Безпечний екологічний засіб для миття посуду ефективно діє як у гарячій, так і в холодній воді. Ідеально миє посуд до блиску. Шкіра рук залишається гладенькою і ніжною завдяки гліцерину, натуральної олії Авокадо і екстракту алое. Екстракт Алое, що містить вітаміни С і Е, також захищає руки від передчасного старіння. Після використання компоненти кошти швидко розпадаються на біологічні складові. Нейтральний pH. Не тестується на тваринах.</description>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Фрекен Бок</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="926922834" available="true">
+  <offer id="926922834" available="false">
     <url>https://polineo.in.ua/ua/p926922834-ekologichnij-zasib-freken.html</url>
     <price>204.57</price>
     <currencyId>UAH</currencyId>
@@ -52519,8 +52519,8 @@ Persil Expert має найкращу формулу у своїй історі�
     <vendor>Фрекен Бок</vendor>
     <vendorCode>Фрекен БокA</vendorCode>
     <description>Безпечний екологічний засіб для миття посуду ефективно діє як у гарячій, так і в холодній воді. Ідеально миє посуд до блиску. Шкіра рук залишається гладенькою і ніжною завдяки гліцерину, масла Ромашки і вітаміну Е. Масло Ромашки має антибактеріальний ефект. Після використання компоненти кошти швидко розпадаються на біологічні складові. Нейтральний pH. Не тестується на тваринах</description>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Фрекен БокA</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="926926150" available="true">
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Фрекен БокA</article><stock_quantity>0</stock_quantity></offer>
+  <offer id="926926150" available="false">
     <url>https://polineo.in.ua/ua/p926926150-ekologichnij-zasib-freken.html</url>
     <price>204.57</price>
     <currencyId>UAH</currencyId>
@@ -52532,7 +52532,7 @@ Persil Expert має найкращу формулу у своїй історі�
     <vendor>Фрекен Бок</vendor>
     <vendorCode>Фрекен БокB</vendorCode>
     <description>Безпечний екологічний засіб для миття посуду ефективно діє як у гарячій, так і в холодній воді. Ідеально миє посуд до блиску. Шкіра рук залишається гладенькою і ніжною завдяки гліцерину, натуральної олії Олії та екстракту Лимона, що має в своєму складі вітаміни А, В, Р, С Екстракт Лимону ефективно допомагає розчиняти і видаляти жир, залишаючи при цьому свіжий цитрусовий аромат. Після використання компоненти кошти швидко розпадаються на біологічні складові. Нейтральний pH. Не тестується на тваринах.</description>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Фрекен БокB</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Фрекен БокB</article><stock_quantity>0</stock_quantity></offer>
   <offer id="926932995" available="true">
     <url>https://polineo.in.ua/ua/p926932995-ekologichnij-miyuchij-zasib.html</url>
     <price>289.91</price>
@@ -162342,7 +162342,7 @@ PEVA — абсолютно нетоксичний полімерний мате
 
 </description>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Д A11609</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2396088920" available="true">
+  <offer id="2396088920" available="false">
     <url>https://polineo.in.ua/ua/p2396088920-nabir-dlya-zbirannya.html</url>
     <price>1076.79</price>
     <currencyId>UAH</currencyId>
@@ -162374,7 +162374,7 @@ PEVA — абсолютно нетоксичний полімерний мате
     <param name="Наличие механизма отжима" unit="">Есть</param>
     <param name="Ширина насадки" unit="см">12.0</param>
     <param name="Довжина насадки" unit="см">31.0</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Д 84304</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Д 84304</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2396089255" available="true">
     <url>https://polineo.in.ua/ua/p2396089255-nabir-dlya-zbirannya.html</url>
     <price>977.65</price>
@@ -182318,7 +182318,7 @@ W3- Протиральні матеріали у коробі з відбірк�
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>100131-001-000</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2881959762" available="false">
     <url>https://polineo.in.ua/ua/p2881959762-schitka-dlya-mittya.html</url>
-    <price>4979.84</price>
+    <price>5271.00</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7059501926_schitka-dlya-mittya.jpg</picture>
@@ -183237,7 +183237,7 @@ W3- Протиральні матеріали у коробі з відбірк�
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>DUS120green</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2894215883" available="false">
     <url>https://polineo.in.ua/ua/p2894215883-schitka-dlya-mittya.html</url>
-    <price>4677.39</price>
+    <price>5271.00</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7059501926_schitka-dlya-mittya.jpg</picture>
@@ -184778,7 +184778,7 @@ T7 - Midsize Coreless System
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>SilkenA</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2906574679" available="false">
     <url>https://polineo.in.ua/ua/p2906574679-teleskopichna-shvabra-dlya.html</url>
-    <price>3514.00</price>
+    <price>3639.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7053898476_teleskopichna-shvabra-dlya.jpg</picture>
@@ -184819,7 +184819,7 @@ T7 - Midsize Coreless System
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35 см</param><article>280246248516</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2906584236" available="false">
     <url>https://polineo.in.ua/ua/p2906584236-teleskopichna-shvabra-dlya.html</url>
-    <price>3514.00</price>
+    <price>3639.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7053898476_teleskopichna-shvabra-dlya.jpg</picture>
@@ -184860,7 +184860,7 @@ T7 - Midsize Coreless System
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>280247249517</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2906595016" available="false">
     <url>https://polineo.in.ua/ua/p2906595016-teleskopichna-shvabra-dlya.html</url>
-    <price>4329.75</price>
+    <price>4643.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7053898476_teleskopichna-shvabra-dlya.jpg</picture>
@@ -185254,7 +185254,7 @@ T7 - Midsize Coreless System
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>25515040</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2919327825" available="false">
     <url>https://polineo.in.ua/ua/p2919327825-schitka-dlya-mittya.html</url>
-    <price>3006.98</price>
+    <price>3388.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7068522151_schitka-dlya-mittya.jpg</picture>
@@ -194342,7 +194342,7 @@ T7 - Midsize Coreless System
 Країна походження: Китай</description>
     <param name="Матеріал насадки">Мікрофібра</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>Д CB10720</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2968057260" available="true">
+  <offer id="2968057260" available="false">
     <url>https://polineo.in.ua/ua/p2968057260-nabir-dlya-pribirannya.html</url>
     <price>253.51</price>
     <currencyId>UAH</currencyId>
@@ -194356,7 +194356,7 @@ T7 - Midsize Coreless System
 
 Габарити (см): 25,5*25*88</description>
     <param name="Колір">Блакитний</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>Д ZP84270/Lbl</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>Д ZP84270/Lbl</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2968069201" available="true">
     <url>https://polineo.in.ua/ua/p2968069201-plastikove-kriplennya-dlya.html</url>
     <price>102.91</price>
@@ -205389,7 +205389,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
   <offer id="3272836972" available="false">
     <url>https://polineo.in.ua/ua/p3272836972-schitka-dlya-mittya.html</url>
-    <price>5459.25</price>
+    <price>5961.25</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7068522151_schitka-dlya-mittya.jpg</picture>
@@ -205625,7 +205625,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <stock_quantity>0</stock_quantity><article>POL-3287412960</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
   <offer id="3287413080" available="false">
     <url>https://polineo.in.ua/ua/p3287413080-schitka-dlya-mittya.html</url>
-    <price>4417.60</price>
+    <price>4668.60</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7917179566_schitka-dlya-mittya.jpg</picture>
@@ -205668,7 +205668,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
   <offer id="3287641012" available="false">
     <url>https://polineo.in.ua/ua/p3287641012-schitka-dlya-mittya.html</url>
-    <price>5459.25</price>
+    <price>5961.25</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7917179566_schitka-dlya-mittya.jpg</picture>
@@ -205776,7 +205776,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
   <offer id="3289656061" available="false">
     <url>https://polineo.in.ua/ua/p3289656061-schitka-dlya-mittya.html</url>
-    <price>7341.75</price>
+    <price>7592.75</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7922026949_schitka-dlya-mittya.jpg</picture>
@@ -205884,9 +205884,9 @@ Vialli S9B — компактний настінний дозатор для р�
 </description>
     <param name="Матеріал" unit="">Телескоп - алюміній, щітка - пластик, стяжка- метал і пінополіуретанова смужка</param>
   <stock_quantity>0</stock_quantity><vendor>No Brand</vendor><article>POL-3289656061</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
-  <offer id="3289669852" available="true">
+  <offer id="3289669852" available="false">
     <url>https://polineo.in.ua/ua/p3289669852-schitka-dlya-mittya.html</url>
-    <price>4894.50</price>
+    <price>5271.00</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7922026949_schitka-dlya-mittya.jpg</picture>
@@ -205993,7 +205993,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
 </description>
     <param name="Матеріал" unit="">Телескоп - алюміній, щітка - пластик, стяжка- метал і пінополіуретанова смужка</param>
-  <stock_quantity>50</stock_quantity><vendor>No Brand</vendor><article>POL-3289669852</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <stock_quantity>0</stock_quantity><vendor>No Brand</vendor><article>POL-3289669852</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
   <offer id="3289840741" available="true">
@@ -206118,7 +206118,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <stock_quantity>50</stock_quantity><article>POL-3289888598</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
-  <offer id="3291149997" available="true">
+  <offer id="3291149997" available="false">
     <url>https://polineo.in.ua/ua/p3291149997-schitka-dlya-mittya.html</url>
     <price>4329.75</price>
     <currencyId>UAH</currencyId>
@@ -206249,7 +206249,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
 </description>
     <param name="Матеріал" unit="">Телескоп - алюміній, щітка - пластик, стяжка- метал і пінополіуретанова смужка</param>
-  <stock_quantity>50</stock_quantity><vendor>No Brand</vendor><article>POL-3291149997</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <stock_quantity>0</stock_quantity><vendor>No Brand</vendor><article>POL-3291149997</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 <offer id="3291164971" available="false">
     <url>https://polineo.in.ua/ua/p3291164971-schitka-dlya-mittya.html</url>
     <price>6400.50</price>
@@ -206609,7 +206609,7 @@ Vialli S9B — компактний настінний дозатор для р�
 </description>
     <param name="Матеріал" unit="">Телескоп - алюміній, щітка - пластик, стяжка- метал і пінополіуретанова смужка</param>
   <stock_quantity>0</stock_quantity><vendor>No Brand</vendor><article>POL-3295651088</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
-  <offer id="3295659716" available="true">
+  <offer id="3295659716" available="false">
     <url>https://polineo.in.ua/ua/p3295659716-schitka-dlya-mittya.html</url>
     <price>4417.60</price>
     <currencyId>UAH</currencyId>
@@ -206668,10 +206668,10 @@ Vialli S9B — компактний настінний дозатор для р�
 
 Призначення:
 Очищення сонячних панелей від пилу, бруду, води та поверхневих забруднень, догляд за фотоелектричними модулями, використання для домашніх і комерційних сонячних електростанцій.</description>
-  <stock_quantity>50</stock_quantity><vendor>No Brand</vendor><article>POL-3295659716</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <stock_quantity>0</stock_quantity><vendor>No Brand</vendor><article>POL-3295659716</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
-  <offer id="3297740920" available="true">
+  <offer id="3297740920" available="false">
     <url>https://polineo.in.ua/ua/p3297740920-schitka-dlya-mittya.html</url>
     <price>3074.75</price>
     <currencyId>UAH</currencyId>
@@ -206850,7 +206850,295 @@ Vialli S9B — компактний настінний дозатор для р�
 
  </description>
     <param name="Матеріал" unit="">Телескоп - алюміній, щітка - пластик, стяжка- метал і пінополіуретанова смужка</param>
-  <stock_quantity>50</stock_quantity><vendor>No Brand</vendor><article>POL-3297740920</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <stock_quantity>0</stock_quantity><vendor>No Brand</vendor><article>POL-3297740920</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+
+
+  <offer id="3300508745" available="false">
+    <url>https://polineo.in.ua/ua/p3300508745-schitka-dlya-pidmitannya.html</url>
+    <price>514.55</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>21341957</categoryId>
+    <picture>https://images.prom.ua/788581266_schitka-dlya-pidmitannya.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Щітка для підмітання з м'якою щетиною</name>
+    <vendor>Uctem</vendor>
+    <vendorCode>MF382</vendorCode>
+    <country_of_origin>Туреччина</country_of_origin>
+    <description>Щітка для прибирання вулиць, пластикова основа 500х60мм. Під кий отвір з різьбленням.
+Щетина м'яка: довжина 90 мм, діаметр 0,5-1,6. Матеріал: основа - пластик, щетина - поліпропілен в червоному, чорному, білому, синьому кольорах. Особливості: отвір під кутом 45 градусів з різьбленням під тримач для ручки (кия).
+  
+Рекомендації: можлива додаткова комплектація києм довжиною 1300мм з різьбленням на кінці.
+ 
+ 
+
+Призначення інвентаря: Щітка для вулиці
+Виробник: Uctem
+Ширина щетини, см: 7,5
+Ширина совка, см: 50
+Жорсткість щетини: м'яка
+</description>
+    <param name="Тип">Щітка</param>
+  <stock_quantity>0</stock_quantity><article>POL-3300508745</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <offer id="3301422811" available="true">
+    <url>https://polineo.in.ua/ua/p3301422811-styazhka-dlya-zgonu.html</url>
+    <price>753.00</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>21341958</categoryId>
+    <picture>https://images.prom.ua/7950206086_styazhka-55-sm.jpg</picture>
+    <picture>https://images.prom.ua/7950206085_styazhka-55-sm.jpg</picture>
+    <picture>https://images.prom.ua/7950236540_styazhka-55-sm.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Стяжка 55 см для згону води та снігу із сонячних панелей з металевою рукояткою 130 см 529287</name>
+    <vendor>Uctem</vendor>
+    <vendorCode>529287</vendorCode>
+    <description>Стяжка для згону води та снігу із сонячних панелей з металевою рукояткою 130 см (кольори в асортименті)
+Практичний інструмент для очищення сонячних панелей, скла та інших гладких поверхонь від води, снігу й залишків мийних засобів.
+Стяжка для згону води із сонячних панелей із цільною рукояткою довжиною 130 см — зручний та надійний інструмент для догляду за сонячними модулями та скляними поверхнями. Допомагає швидко прибирати залишки води після миття, видаляти вологу, мийні розчини та сніг із поверхні панелей.
+Комплект складається з міцної цільної металевої рукоятки з фарбованим покриттям та пластикової стяжки з гумовою робочою насадкою. Завдяки різьбовому з'єднанню стяжка надійно кріпиться до рукоятки та готова до використання.
+Переваги стяжки:
+
+
+Цільна металева пофарбована рукоятка 130 см — міцна конструкція без телескопічних секцій, зручна для щоденного використання.
+
+
+Фарбоване покриття — надає металевій рукоятці привабливого вигляду та забезпечує естетичний зовнішній вигляд
+
+
+Різьбове кріплення — забезпечує надійне з'єднання рукоятки зі стяжкою.
+
+
+Міцний пластиковий корпус — практичний та зручний у використанні.
+
+
+Гумова робоча насадка — допомагає ефективно зганяти воду та залишки мийних засобів із гладких поверхонь.
+
+
+Універсальне застосування — підходить для очищення сонячних панелей, скла та інших гладких поверхонь.
+
+
+Де можна використовувати?
+Стяжка стане корисним помічником для:
+
+
+очищення сонячних панелей від води після миття;
+
+
+видалення снігу із сонячних панелей, розташованих на невеликій висоті;
+
+
+згону води зі скла та скляних поверхонь;
+
+
+видалення залишків мийних засобів після миття;
+
+
+догляду за іншими гладкими поверхнями.
+
+
+Чому варто обрати цю модель?
+Головна особливість комплекту — міцна цільна металева рукоятка довжиною 130 см із фарбованим покриттям. Вона не має висувних секцій, що робить конструкцію простою та зручною у використанні.
+Різьбове з'єднання дозволяє надійно закріпити робочу частину, а гумова насадка допомагає швидко прибирати воду з поверхні.
+Це практичне рішення для власників приватних будинків, сонячних електростанцій та всіх, кому потрібен зручний інструмент для очищення скла й сонячних панелей.
+Технічні характеристики:
+
+
+Тип товару: стяжка для згону води та снігу.
+
+
+Призначення: очищення сонячних панелей, скла та гладких поверхонь.
+
+
+Довжина рукоятки: 130 см.
+
+
+Конструкція рукоятки: цільна, не телескопічна.
+
+
+Матеріал рукоятки: метал.
+
+
+Покриття рукоятки: фарбоване.
+
+
+Тип кріплення: різьбове.
+
+
+Матеріал стяжки: пластик.
+
+
+Робоча частина: гумова насадка.
+
+
+Кольори: в асортименті.
+
+
+Застосування: згін води, снігу та залишків мийних засобів.
+
+
+Умови доставки
+УВАГА! Відправлення товару здійснюється ВИКЛЮЧНО на вантажне відділення Нової пошти.
+Перед оформленням замовлення переконайтеся, що у вашому населеному пункті є вантажне відділення Нової пошти.
+Замовляйте практичну стяжку для очищення сонячних панелей та скляних поверхонь — зручний інструмент для підтримання чистоти й догляду за вашими поверхнями!</description>
+  <stock_quantity>50</stock_quantity><article>POL-3301422811</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <offer id="3301524244" available="true">
+    <url>https://polineo.in.ua/ua/p3301524244-schitka-vulichna-dlya.html</url>
+    <price>978.90</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>21341957</categoryId>
+    <picture>https://images.prom.ua/7950330403_schitka-vulichna-dlya.jpg</picture>
+    <picture>https://images.prom.ua/7950330400_schitka-vulichna-dlya.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Щітка вулична для підмітання з жорсткою щетиною 60 см з металевою рукояткою 130 см, мітла для прибирання снігу та листя 379287</name>
+    <vendor>Dacia</vendor>
+    <vendorCode>379287</vendorCode>
+    <description>
+
+
+
+
+
+
+
+
+
+
+Універсальна вулична щітка 60 см з жорсткою щетиною та металевою пофарбованою рукояткою 130 см
+Практичний інструмент для прибирання подвір'я, тротуарів, доріжок, гаражів, складів та інших територій!
+Універсальна вулична щітка — надійний помічник для підтримання чистоти біля будинку, на прибудинковій території, у гаражі, господарських та виробничих приміщеннях.
+Завдяки широкій робочій частині 60 см та жорсткій щетині щітка ефективно справляється з різними видами забруднень: листям, піском, пилом, побутовим сміттям та снігом.
+Щітка оснащена цільною металевою пофарбованою рукояткою довжиною 130 см. Міцна конструкція та зручна довжина ручки забезпечують комфорт під час щоденного прибирання.
+Основні переваги
+
+
+Ширина щітки 60 см — дозволяє швидко прибирати великі площі.
+
+
+Жорстка щетина — ефективно змітає листя, пісок, пил, сміття та інші забруднення.
+
+
+Металева пофарбована рукоятка 130 см — міцна та практична конструкція.
+
+
+Цільна рукоятка — без телескопічних секцій та висувних механізмів.
+
+
+Універсальне застосування — підходить для прибирання вулиць, дворів та приміщень.
+
+
+Всесезонне використання — для прибирання снігу взимку, листя восени та пилу й сміття протягом року.
+
+
+Де можна використовувати щітку?
+1. Вуличні території
+
+
+Тротуари та пішохідні доріжки.
+
+
+Подвір'я та прибудинкові території.
+
+
+Майданчики біля будинків та офісів.
+
+
+Вимощені доріжки та території з бруківкою.
+
+
+2. Гаражі та парковки
+
+
+Підмітання підлоги в гаражі.
+
+
+Прибирання піску, пилу та дрібного сміття.
+
+
+Очищення парковок та стоянок.
+
+
+3. Склади та виробничі території
+
+
+Складські приміщення.
+
+
+Майстерні та господарські будівлі.
+
+
+Виробничі й технічні приміщення.
+
+
+4. Сезонне прибирання
+
+
+Змітання опалого листя.
+
+
+Прибирання снігу з доріжок та майданчиків.
+
+
+Видалення піску, пилу та побутового сміття.
+
+
+Чому варто обрати цю щітку?
+Широка робоча частина 60 см допомагає скоротити час прибирання, а жорстка щетина дозволяє ефективно змітати різні забруднення. Металева пофарбована рукоятка довжиною 130 см забезпечує зручність та надійність під час використання.
+Це практичний інвентар для приватного будинку, дачі, комунального господарства, магазинів, складів та підприємств.
+Одна універсальна щітка для різних завдань прибирання протягом усього року!
+Технічні характеристики
+
+
+Тип товару: щітка для підмітання, вулична мітла.
+
+
+Призначення: прибирання територій та приміщень.
+
+
+Ширина робочої частини: 60 см.
+
+
+Тип щетини: жорстка.
+
+
+Довжина рукоятки: 130 см.
+
+
+Матеріал рукоятки: метал.
+
+
+Покриття рукоятки: фарбоване.
+
+
+Конструкція рукоятки: цільна.
+
+
+Застосування: прибирання снігу, листя, пилу, піску, сміття та інших забруднень.
+
+
+УВАГА! УМОВИ ДОСТАВКИ
+Відправлення товару здійснюється ВИКЛЮЧНО на вантажне відділення Нової пошти!
+Відправлення на поштомати та звичайні відділення Нової пошти не здійснюється.
+Перед оформленням замовлення обов'язково перевірте наявність вантажного відділення Нової пошти у вашому населеному пункті.
+Замовляйте універсальну вуличну щітку для ефективного прибирання територій — практичне рішення для дому, господарства та роботи!
+
+
+
+
+
+
+
+
+
+
+</description>
+    <param name="Длина ручки" unit="см">130</param>
+    <param name="Тип ручки" unit="">цельная</param>
+    <param name="Назначение" unit="">Для пола</param>
+    <param name="Тип" unit="">Щетка</param>
+    <param name="Ширина рабочей части" unit="">60</param>
+  <stock_quantity>50</stock_quantity><article>POL-3301524244</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
   </offers>
