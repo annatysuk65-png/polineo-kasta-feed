@@ -63585,7 +63585,7 @@ Tовщина корпусу — 1,5 мм
     <param name="Форма">Кругла</param>
     <param name="Ширина" unit="мм">215</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>10337</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1319066839" available="true">
+  <offer id="1319066839" available="false">
     <url>https://polineo.in.ua/ua/p1319066839-vidro-dlya-smittya.html</url>
     <price>362.70</price>
     <currencyId>UAH</currencyId>
@@ -63632,7 +63632,7 @@ Tовщина корпусу — 1,5 мм
     <param name="Форма">Кругла</param>
     <param name="Колір">Сірий</param>
     <param name="Ширина" unit="мм">215</param>
-  <param name="Розмір">-</param><article>10338</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>10338</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1319066841" available="true">
     <url>https://polineo.in.ua/ua/p1319066841-vidro-dlya-smittya.html</url>
     <price>554.71</price>
@@ -135718,7 +135718,7 @@ Hozelock — інноваційна компанія, перша у світі, 
     <param name="Тип мусорного ведра" unit="">С поворотной крышкой</param>
     <param name="Форма" unit="">Треугольная</param>
   <param name="Розмір">-</param><article>12499</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1665495901" available="true">
+  <offer id="1665495901" available="false">
     <url>https://polineo.in.ua/ua/p1665495901-portativnij-pereduvnij-umivalnik.html</url>
     <price>4274.53</price>
     <currencyId>UAH</currencyId>
@@ -135765,7 +135765,7 @@ Hozelock — інноваційна компанія, перша у світі, 
 Об'єм місткості для рідкого мила, л: 3.
 Висота умивальника, мм: 830.
 Гарантія: 12 місяців.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>CHH-7701</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>CHH-7701</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1665751781" available="true">
     <url>https://polineo.in.ua/ua/p1665751781-yemkist-200-gorizontalna.html</url>
     <price>5052.63</price>
