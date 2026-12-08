@@ -17499,9 +17499,9 @@ EAN код: 8020090027093
     <param name="Назначение" unit="">Отжимной механизм для ведра Т-6</param>
     <param name="Страна происхождения" unit="">Украина</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>ТО-6</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533723477" available="false">
+  <offer id="533723477" available="true">
     <url>https://polineo.in.ua/ua/p533723477-zasib-miyuchij-dlya.html</url>
-    <price>1506.00</price>
+    <price>1593.85</price>
     <currencyId>UAH</currencyId>
     <categoryId>21342018</categoryId>
     <picture>https://images.prom.ua/788592923_zasib-miyuchij-dlya.jpg</picture>
@@ -17513,7 +17513,7 @@ EAN код: 8020090027093
     <description>Засіб миючий на спиртовій основі, застосовується для мармурової підлоги, підлоги з плитки, керамічної крихти і т. п. має високу очисну здатність; забезпечує блиск; швидко випаровується; не залишає розлучень; не потребує змивання. ХАРАКТЕРИСТИКА Об'єм - 10 л Складу - 5-10%: ізопропіловий спирт &amp;lt;5%: органічні розчинники. Додаткові компоненти: стабілізатори, консерванти, барвники, ароматизатор. Не містить фосфору. Розведення використовують 0,5-2% розчин (50-200 мл засобу на 10 л води), в залежності від ступеня забруднення pH - 10 ± 1 Аромат - хвоя Країна-виробник - Італія</description>
     <param name="Особливість засобу">Органічне</param>
     <param name="Об`єм" unit="мл">10000</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>D.N.P.1000/M</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>D.N.P.1000/M</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533723482" available="false">
     <url>https://polineo.in.ua/ua/p533723482-skrebok-dlya-zgonu.html</url>
     <price>1877.48</price>
@@ -29799,7 +29799,7 @@ Tовщина корпусу — 1,5 мм
     <param name="Цвет / Покрытие" unit="">Глянцевая</param>
     <param name="Размеры, мм" unit="">230х120х62 мм</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>E-901S</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="672464004" available="true">
+  <offer id="672464004" available="false">
     <url>https://polineo.in.ua/ua/p672464004-schitka-dlya-unitazu.html</url>
     <price>353.91</price>
     <currencyId>UAH</currencyId>
@@ -29825,7 +29825,7 @@ Tовщина корпусу — 1,5 мм
 </description>
     <param name="Тип ершика">Підлоговий</param>
     <param name="Колір">Білий</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>6550</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>6550</article><stock_quantity>0</stock_quantity></offer>
   <offer id="672465359" available="false">
     <url>https://polineo.in.ua/ua/p672465359-schitka-dlya-unitazu.html</url>
     <price>2360.66</price>
@@ -75918,7 +75918,7 @@ EU, OC стандарти безпеки
 Виробник Дубенський завод ГТВ
 </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">120х80 см</param><article>К37</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1403042259" available="true">
+  <offer id="1403042259" available="false">
     <url>https://polineo.in.ua/ua/p1403042259-schitka-dlya-unitazu.html</url>
     <price>150.60</price>
     <currencyId>UAH</currencyId>
@@ -75937,7 +75937,7 @@ EU, OC стандарти безпеки
 Виробник Україна
 </description>
     <param name="Колір">Білий</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>2Zб</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>2Zб</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1403791159" available="false">
     <url>https://polineo.in.ua/ua/p1403791159-poruchen-pidlogovij-pidjomnij.html</url>
     <price>10776.69</price>
@@ -80400,7 +80400,7 @@ pH - 4
     <param name="Рівень шуму" unit="дБ">72</param>
     <param name="Ширина" unit="см">15.3</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>AT1420C</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1531941061" available="true">
+  <offer id="1531941061" available="false">
     <url>https://polineo.in.ua/ua/p1531941061-schitka-dlya-unitazu.html</url>
     <price>392.82</price>
     <currencyId>UAH</currencyId>
@@ -80419,7 +80419,7 @@ pH - 4
 Місця застосування: із середнім і низьким трафіком відвідування: ресторани, кафе, готелі, офіси.</description>
     <param name="Тип ершика">Настінний</param>
     <param name="Колір">Білий</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>B402402_White</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>B402402_White</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1539480995" available="true">
     <url>https://polineo.in.ua/ua/p1539480995-lopata-snig-zerno.html</url>
     <price>302.46</price>
@@ -158809,7 +158809,7 @@ Urinex не можна використовувати для чищення кр
     <description>Виготовлений із міцного високоякісного пластику.</description>
     <param name="Матеріал ручки">Пластик</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">40 х 16 х 11,5 см</param><article>Д 84220</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="2377762076" available="true">
+  <offer id="2377762076" available="false">
     <url>https://polineo.in.ua/ua/p2377762076-tualetnij-nabir-zambak.html</url>
     <price>150.60</price>
     <currencyId>UAH</currencyId>
@@ -158831,7 +158831,7 @@ Urinex не можна використовувати для чищення кр
 
 Атрибут от бренда Zambak Plastik стане справжньою знахідкою для інтер'єру Вашої ванної кімнати. Маленька, але дуже корисна та практична деталь для комфорту та затишку в домі.</description>
     <param name="Матеріал ручки">Пластик</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35х10х10 см</param><article>Д 84028</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35х10х10 см</param><article>Д 84028</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2377774940" available="false">
     <url>https://polineo.in.ua/ua/p2377774940-schitka-dlya-unitaza.html</url>
     <price>129.27</price>
@@ -184970,7 +184970,7 @@ T7 - Midsize Coreless System
   <param name="Колір">Комбінований</param><param name="Розмір">40 см</param><article>LY682</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2912135452" available="true">
     <url>https://polineo.in.ua/ua/p2912135452-styazhka-skvidzh-dlya.html</url>
-    <price>212.10</price>
+    <price>237.20</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341966</categoryId>
     <picture>https://images.prom.ua/7058886186_styazhka-skvidzh-dlya.jpg</picture>
@@ -187655,7 +187655,7 @@ T7 - Midsize Coreless System
 
 Атрибут від бренду Zambak Plastik стане справжньою знахідкою для інтер'єру Вашої ванної кімнати. Маленька, але дуже корисна і практична деталь для комфорту і затишку в домі.</description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>ZP84550</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="2933663380" available="true">
+  <offer id="2933663380" available="false">
     <url>https://polineo.in.ua/ua/p2933663380-tualetnij-nabir-zambak.html</url>
     <price>282.38</price>
     <currencyId>UAH</currencyId>
@@ -187676,7 +187676,7 @@ T7 - Midsize Coreless System
 Туалетний набір Zambak Plastik Ipek 35х10х10 см ZP84028 стане відмінним доповненням до ванної кімнати. Щітка на підставці виконані з високоміцного якісного пластику. Набір стійкий на поверхні і простий у використанні.
 
 Атрибут від бренду Zambak Plastik стане справжньою знахідкою для інтер'єру Вашої ванної кімнати. Маленька, але дуже корисна і практична деталь для комфорту і затишку в домі.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35х10х10 см</param><article>ZP84028</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35х10х10 см</param><article>ZP84028</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2933667107" available="false">
     <url>https://polineo.in.ua/ua/p2933667107-tualetnij-nabir-krishkoyu.html</url>
     <price>107.93</price>
@@ -204860,7 +204860,7 @@ Vialli S9B — компактний настінний дозатор для р�
 Країна-виробник:  Китай
 </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>VS-110F_Green</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="3196617294" available="true">
+  <offer id="3196617294" available="false">
     <url>https://polineo.in.ua/ua/p3196617294-osvizhuvach-reshitka-dlya.html</url>
     <price>110.44</price>
     <currencyId>UAH</currencyId>
@@ -204882,7 +204882,7 @@ Vialli S9B — компактний настінний дозатор для р�
 Вага: 42 г
 Країна-виробник:  Китай
 </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>VS-110F_Orange</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>VS-110F_Orange</article><stock_quantity>0</stock_quantity></offer>
   <offer id="3196618273" available="true">
     <url>https://polineo.in.ua/ua/p3196618273-osvizhuvach-reshitka-dlya.html</url>
     <price>110.44</price>
@@ -207285,6 +207285,83 @@ Vialli S9B — компактний настінний дозатор для р�
  </description>
     <param name="Матеріал" unit="">Телескоп - метал пластифікований , стяжка- платик, щітка - пластик</param>
   <stock_quantity>0</stock_quantity><article>POL-3302949647</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+
+
+  <offer id="3306867819" available="true">
+    <url>https://polineo.in.ua/ua/p3306867819-styazhka-plastikova-dlya.html</url>
+    <price>325.05</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>21341958</categoryId>
+    <picture>https://images.prom.ua/7961710237_styazhka-plastikova-dlya.jpg</picture>
+    <picture>https://images.prom.ua/7961638734_styazhka-plastikova-dlya.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Стяжка пластикова  для згону води, снігу та мийних засобів , 55 см   529</name>
+    <vendor>Uctem</vendor>
+    <vendorCode>529</vendorCode>
+    <country_of_origin>Туреччина</country_of_origin>
+    <description> 
+Стяжка  шириною 55 см — практичний інструмент для видалення води, мокрого снігу та залишків мийних засобів із гладких поверхонь. Підходить для професійного та побутового використання під час миття й очищення різних поверхонь.
+Стяжка допомагає швидко та зручно зганяти воду після миття, видаляти залишки мийного розчину, а також очищати поверхні від мокрого снігу. Завдяки широкій робочій частині дозволяє обробляти значну площу за один рух.
+Основні переваги:
+
+
+Згін води — ефективне видалення води та залишків вологи після миття.
+
+
+Видалення снігу — підходить для згону мокрого снігу із сонячних панелей та інших гладких поверхонь.
+
+
+Згін мийних засобів — допомагає видаляти мильний розчин і залишки мийних засобів під час миття.
+
+
+Ширина 55 см — зручна для очищення великих площ.
+
+
+Універсальність — підходить для різних гладких поверхонь.
+
+
+Сфера застосування:
+
+
+Сонячні панелі та фотомодулі.
+
+
+Вікна та скляні фасади.
+
+
+Вітрини та скляні перегородки.
+
+
+Дзеркальні та інші гладкі поверхні.
+
+
+Поверхні після миття, з яких потрібно видалити воду або мийний розчин.
+
+
+Характеристики:
+
+
+Виробник: Uctem
+
+
+Довжина робочої частини: 55 см
+
+
+Матеріал корпусу: пластик
+
+
+Вага: 0,512 кг
+
+
+Призначення: згону води, мокрого снігу та мийних засобів із гладких поверхонь.
+
+
+Стяжка Uctem — універсальне рішення для миття, очищення та догляду за скляними поверхнями й сонячними панелями.</description>
+    <param name="Тип">Скребок</param>
+    <param name="Тип ручки">цілісна</param>
+    <param name="Ширина робочої частини" unit="см">55</param>
+  <stock_quantity>50</stock_quantity><article>POL-3306867819</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
   </offers>
