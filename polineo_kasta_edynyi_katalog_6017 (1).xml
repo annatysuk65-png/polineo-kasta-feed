@@ -11272,7 +11272,7 @@ pH - 9,0 ± 1
     <param name="Цвет / Покрытие" unit="">Белый</param>
     <param name="Дополнительные характеристики" unit="">130 градусов</param>
   <param name="Розмір">-</param><article>BA0130</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533722145" available="false">
+  <offer id="533722145" available="true">
     <url>https://polineo.in.ua/ua/p533722145-kij-stalevij-plastikovim.html</url>
     <price>134.29</price>
     <currencyId>UAH</currencyId>
@@ -11296,7 +11296,7 @@ pH - 9,0 ± 1
     <param name="Материал корпуса" unit="">Сталь с пластиковым покрытием</param>
     <param name="Страна происхождения" unit="">Италия</param>
     <param name="Телескопическая штанга" unit="">Нет</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">120 см</param><article>11527</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">120 см</param><article>11527</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533722147" available="false">
     <url>https://polineo.in.ua/ua/p533722147-shkrebok-dlya-zgonu.html</url>
     <price>1331.56</price>
@@ -80422,7 +80422,7 @@ pH - 4
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>B402402_White</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1539480995" available="true">
     <url>https://polineo.in.ua/ua/p1539480995-lopata-snig-zerno.html</url>
-    <price>302.46</price>
+    <price>427.96</price>
     <currencyId>UAH</currencyId>
     <categoryId>103725104</categoryId>
     <picture>https://images.prom.ua/3526937950_lopata-snig-zerno.jpg</picture>
@@ -80575,7 +80575,7 @@ pH - 4
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>14012</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1539589719" available="true">
     <url>https://polineo.in.ua/ua/p1539589719-cherenki-dlya-lopat.html</url>
-    <price>115.46</price>
+    <price>155.62</price>
     <currencyId>UAH</currencyId>
     <categoryId>103725104</categoryId>
     <picture>https://images.prom.ua/3527269464_cherenki-dlya-lopat.jpg</picture>
@@ -80926,7 +80926,7 @@ pH - 4
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>К0266</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1546435627" available="true">
     <url>https://polineo.in.ua/ua/p1546435627-lopata-snig-plastik.html</url>
-    <price>356.42</price>
+    <price>379.01</price>
     <currencyId>UAH</currencyId>
     <categoryId>103725104</categoryId>
     <picture>https://images.prom.ua/7049483175_lopata-snig-plastik.jpg</picture>
@@ -184645,7 +184645,7 @@ T7 - Midsize Coreless System
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>BA4490</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2904310921" available="true">
     <url>https://polineo.in.ua/ua/p2904310921-lopata-snigopribiralna-plastik.html</url>
-    <price>524.59</price>
+    <price>577.30</price>
     <currencyId>UAH</currencyId>
     <categoryId>89102328</categoryId>
     <picture>https://images.prom.ua/7062559874_lopata-snigopribiralna-plastik.jpg</picture>
@@ -186726,7 +186726,7 @@ T7 - Midsize Coreless System
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">200 мм</param><article>К0274</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2932912778" available="true">
     <url>https://polineo.in.ua/ua/p2932912778-lopata-saperna-derevyanim.html</url>
-    <price>483.18</price>
+    <price>558.48</price>
     <currencyId>UAH</currencyId>
     <categoryId>89102328</categoryId>
     <picture>https://images.prom.ua/7090648343_lopata-saperna-z.jpg</picture>
@@ -186940,7 +186940,7 @@ T7 - Midsize Coreless System
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">40мм</param><article>К0288</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2932973626" available="true">
     <url>https://polineo.in.ua/ua/p2932973626-derzhak-dlya-lopat.html</url>
-    <price>194.53</price>
+    <price>244.73</price>
     <currencyId>UAH</currencyId>
     <categoryId>89102328</categoryId>
     <picture>https://images.prom.ua/7090756263_derzhak-dlya-lopat.jpg</picture>
