@@ -49622,7 +49622,7 @@ pH - 9
 Довжина алюмінієвої рукоятки: 3 по 300 = 900 див. 
 Використовується: В закладах харчування, медичних закладах. громадських місцях і на промислових об'єктах.</description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">9 м</param><article>TUS283</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="905713292" available="true">
+  <offer id="905713292" available="false">
     <url>https://polineo.in.ua/ua/p905713292-tus284-kij-alyuminiyevij.html</url>
     <price>8408.50</price>
     <currencyId>UAH</currencyId>
@@ -49636,7 +49636,7 @@ pH - 9
 Телескопічний алюмінієвий кий для миття вікон виконаний з легкого матеріалу - алюмінію, не іржавіє і легкий у використанні. Дозволяє мити високі фасади без використання сходів. Кий може складатися з двох або трьох частин, він може бути різної довжини. З допомогою пластикових фіксаторів може бути підібрана відповідна висота. 
 Довжина алюмінієвої рукоятки: 3 за 370 = 11000 див. 
 Використовується: В закладах харчування, медичних закладах. громадських місцях і на промислових об'єктах.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">11 м</param><article>TUS284</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">11 м</param><article>TUS284</article><stock_quantity>0</stock_quantity></offer>
   <offer id="906452634" available="false">
     <url>https://polineo.in.ua/ua/p906452634-0750100-material-odnorazovogo.html</url>
     <price>335.09</price>
@@ -185254,7 +185254,7 @@ T7 - Midsize Coreless System
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>25515040</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2919327825" available="false">
     <url>https://polineo.in.ua/ua/p2919327825-schitka-dlya-mittya.html</url>
-    <price>3388.50</price>
+    <price>3514.00</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7068522151_schitka-dlya-mittya.jpg</picture>
@@ -202725,7 +202725,7 @@ Ecolabel - Європейське екологічне маркування Euro
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Z279</article><stock_quantity>50</stock_quantity></offer>
   <offer id="3132202452" available="true">
     <url>https://polineo.in.ua/ua/p3132202452-nabir-dlya-pribirannya.html</url>
-    <price>1263.79</price>
+    <price>1004.00</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341949</categoryId>
     <picture>https://images.prom.ua/7577554103_nabir-dlya-pribirannya.jpg</picture>
@@ -202754,7 +202754,7 @@ Ecolabel - Європейське екологічне маркування Euro
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Z304</article><stock_quantity>50</stock_quantity></offer>
   <offer id="3132243527" available="true">
     <url>https://polineo.in.ua/ua/p3132243527-vidro-zambak-plastik.html</url>
-    <price>1281.36</price>
+    <price>1114.44</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341949</categoryId>
     <picture>https://images.prom.ua/7577570208_vidro-zambak-plastik.jpg</picture>
@@ -206394,7 +206394,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
   <offer id="3292945839" available="true">
     <url>https://polineo.in.ua/ua/p3292945839-komplekt-dlya-ochischennya.html</url>
-    <price>1085.58</price>
+    <price>1211.08</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7929266562_komplekt-dlya-ochischennya.jpg</picture>
@@ -206882,7 +206882,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <stock_quantity>0</stock_quantity><article>POL-3300508745</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
   <offer id="3301422811" available="true">
     <url>https://polineo.in.ua/ua/p3301422811-styazhka-dlya-zgonu.html</url>
-    <price>753.00</price>
+    <price>740.45</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7950206086_styazhka-55-sm.jpg</picture>
@@ -207632,6 +207632,260 @@ Vialli S9B — компактний настінний дозатор для р�
     <param name="Матеріал ручки/черешка">Алюміній</param>
     <param name="Тип ручки">цілісна</param>
   <stock_quantity>50</stock_quantity><article>POL-3308011745</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+
+
+  <offer id="3309324951" available="true">
+    <url>https://polineo.in.ua/ua/p3309324951-komplekt-dlya-ochischennya.html</url>
+    <price>1128.25</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>21341958</categoryId>
+    <picture>https://images.prom.ua/7960782083_komplekt-dlya-ochischennya.jpg</picture>
+    <picture>https://images.prom.ua/7929266562_komplekt-dlya-ochischennya.jpg</picture>
+    <picture>https://images.prom.ua/7929266564_komplekt-dlya-ochischennya.jpg</picture>
+    <picture>https://images.prom.ua/7929266559_komplekt-dlya-ochischennya.jpg</picture>
+    <picture>https://images.prom.ua/7929266561_komplekt-dlya-ochischennya.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Комплект для очищення сонячних панелей – щітка 29 см, стяжка 55 см, телескопічна ручка 150 см 0073405585</name>
+    <vendor>Dacia</vendor>
+    <vendorCode>0073405585</vendorCode>
+    <country_of_origin>Туреччина</country_of_origin>
+    <description>Комплект для очищення сонячних панелей зі щіткою та стяжкою
+Практичний комплект для миття та очищення сонячних панелей. Набір складається з телескопічної ручки довжиною 150 см, щітки з м'якою щетиною та стяжки шириною 55 см. Дозволяє використовувати щітку для очищення поверхні панелей, а стяжку — для зганяння води після миття.
+Щітка з м'якою щетиною
+Щітка шириною 29 см оснащена м'якою щетиною з поліпропілену для очищення поверхонь від пилу та забруднень. Пластикова основа має різьбове кріплення під кутом 45° для встановлення ручки.
+Стяжка для зганяння води
+Стяжка шириною 55 см оснащена робочою смужкою з пінополіуретану та призначена для зганяння води з поверхні сонячних панелей після миття.
+Телескопічна ручка 150 см
+Сталева телескопічна ручка з фарбованим покриттям має довжину 150 см та складається з 2 частин. Призначена для встановлення щітки або стяжки, що дозволяє використовувати комплект для очищення та догляду за сонячними панелями.
+Переваги комплекту:
+
+
+Комплект 3 в 1 — щітка, стяжка та телескопічна ручка.
+
+
+Щітка шириною 29 см для очищення поверхні панелей.
+
+
+М'яка поліпропіленова щетина.
+
+
+Стяжка шириною 55 см для зганяння води.
+
+
+Телескопічна ручка довжиною 150 см.
+
+
+Різьбове кріплення щітки під кутом 45°.
+
+
+Сталева ручка з фарбованим покриттям.
+
+
+Практичний комплект для догляду за сонячними панелями.
+
+
+Комплектація:
+
+
+Телескопічна ручка 150 см — 1 шт.
+
+
+Щітка з м'якою щетиною — 1 шт.
+
+
+Стяжка 55 см — 1 шт.
+
+
+Характеристики товару
+Телескопічна ручка:
+
+
+Матеріал: сталь.
+
+
+Покриття: фарбоване.
+
+
+Довжина: 150 см.
+
+
+Кількість частин: 2 по 75 см
+
+
+Щітка:
+
+
+Тип: щітка з м'якою щетиною.
+
+
+Матеріал основи: пластик.
+
+
+Розмір основи: 240 × 55 мм.
+
+
+Ширина щітки: 290 мм (29 см).
+
+
+Довжина щетини: 50 мм.
+
+
+Діаметр щетини: 0,5–1,6 мм.
+
+
+Матеріал щетини: поліпропілен.
+
+
+Кріплення: різьбове.
+
+
+Кут кріплення ручки: 45°.
+
+
+Стяжка:
+
+
+Тип: стяжка для очищення поверхонь.
+
+
+Матеріал корпусу: пластик.
+
+
+Ширина: 55 см.
+
+
+Робоча смужка: пінополіуретан.
+
+
+ </description>
+    <param name="Матеріал" unit="">Телескоп -пофарбована сталь , стяжка - пластик, щітка - пластик</param>
+  <stock_quantity>50</stock_quantity><article>POL-3309324951</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <offer id="3309353668" available="true">
+    <url>https://polineo.in.ua/ua/p3309353668-komplekt-dlya-ochischennya.html</url>
+    <price>914.90</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>21341958</categoryId>
+    <picture>https://images.prom.ua/7967850663_komplekt-dlya-ochischennya.jpg</picture>
+    <picture>https://images.prom.ua/7967850666_komplekt-dlya-ochischennya.jpg</picture>
+    <picture>https://images.prom.ua/7929266561_komplekt-dlya-ochischennya.jpg</picture>
+    <picture>https://images.prom.ua/7967850626_komplekt-dlya-ochischennya.jpg</picture>
+    <picture>https://images.prom.ua/7967850658_komplekt-dlya-ochischennya.jpg</picture>
+    <picture>https://images.prom.ua/7967850669_komplekt-dlya-ochischennya.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Комплект для очищення сонячних панелей – щітка 29 см, стяжка 55 см, рукоятка 130 см 2873405585</name>
+    <vendor>Dacia</vendor>
+    <vendorCode>2873405585</vendorCode>
+    <country_of_origin>Туреччина</country_of_origin>
+    <description>Комплект для очищення сонячних панелей зі щіткою та стяжкою
+Практичний комплект для миття та очищення сонячних панелей. Набір складається з  ручки довжиною 130 см, щітки з м'якою щетиною та стяжки шириною 55 см. Дозволяє використовувати щітку для очищення поверхні панелей, а стяжку — для зганяння води після миття.
+Щітка з м'якою щетиною
+Щітка шириною 29 см оснащена м'якою щетиною з поліпропілену для очищення поверхонь від пилу та забруднень. Пластикова основа має різьбове кріплення під кутом 45° для встановлення ручки.
+Стяжка для зганяння води і снігу
+Стяжка шириною 55 см оснащена робочою смужкою з пінополіуретану та призначена для зганяння води і снігу  з поверхні сонячних панелей
+Ручка 130 см
+Сталева телескопічна ручка з фарбованим покриттям має довжину 130 см. Призначена для встановлення щітки або стяжки, що дозволяє використовувати комплект для очищення та догляду за сонячними панелями.
+Переваги комплекту:
+
+
+Комплект 3 в 1 — щітка, стяжка та телескопічна ручка.
+
+
+Щітка шириною 29 см для очищення поверхні панелей.
+
+
+М'яка поліпропіленова щетина.
+
+
+Стяжка шириною 55 см для зганяння води.
+
+
+Телескопічна ручка довжиною 130 см.
+
+
+Різьбове кріплення щітки під кутом 45°.
+
+
+Сталева ручка з фарбованим покриттям.
+
+
+Практичний комплект для догляду за сонячними панелями.
+
+
+Комплектація:
+
+
+ ручка 130 см — 1 шт.
+
+
+Щітка з м'якою щетиною — 1 шт.
+
+
+Стяжка 55 см — 1 шт.
+
+
+Характеристики товару
+Ручка:
+
+
+Матеріал: сталь.
+
+
+Покриття: фарбоване.
+
+
+Довжина: 130 см.
+
+
+Щітка:
+
+
+Тип: щітка з м'якою щетиною.
+
+
+Матеріал основи: пластик.
+
+
+Розмір основи: 240 × 55 мм.
+
+
+Ширина щітки: 290 мм (29 см).
+
+
+Довжина щетини: 50 мм.
+
+
+Діаметр щетини: 0,5–1,6 мм.
+
+
+Матеріал щетини: поліпропілен.
+
+
+Кріплення: різьбове.
+
+
+Кут кріплення ручки: 45°.
+
+
+Стяжка:
+
+
+Тип: стяжка для очищення поверхонь.
+
+
+Матеріал корпусу: пластик.
+
+
+Ширина: 55 см.
+
+
+Робоча смужка: пінополіуретан.
+
+
+ </description>
+    <param name="Матеріал" unit="">Телескоп -пофарбована сталь , стяжка - пластик, щітка - пластик</param>
+  <stock_quantity>50</stock_quantity><article>POL-3309353668</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
   </offers>
