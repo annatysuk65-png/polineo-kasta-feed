@@ -27614,7 +27614,7 @@ pH - 10,4 ± 1
   <param name="Розмір">-</param><article>CJ493/s</article><stock_quantity>50</stock_quantity></offer>
   <offer id="583376166" available="true">
     <url>https://polineo.in.ua/ua/p583376166-styazhka-skvidzh-dlya.html</url>
-    <price>381.52</price>
+    <price>426.70</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341966</categoryId>
     <picture>https://images.prom.ua/905691068_styazhka-skvidzh-dlya.jpg</picture>
@@ -55333,7 +55333,7 @@ Tовщина корпусу — 1,5 мм
 </description>
     <param name="Размер листа,мм" unit="">370х420 мм</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TC150</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="989551399" available="true">
+  <offer id="989551399" available="false">
     <url>https://polineo.in.ua/ua/p989551399-elektrosusharka-dlya-ruk.html</url>
     <price>5747.90</price>
     <currencyId>UAH</currencyId>
@@ -55361,7 +55361,7 @@ Tовщина корпусу — 1,5 мм
 Виробник ZG
 </description>
     <param name="Колір">Білий</param>
-  <param name="Розмір">-</param><article>ZG912-ABS-W</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>ZG912-ABS-W</article><stock_quantity>0</stock_quantity></offer>
   <offer id="989710698" available="false">
     <url>https://polineo.in.ua/ua/p989710698-urna-popilnichkakvadratnametal-pofarbovanij.html</url>
     <price>4041.10</price>
@@ -59133,7 +59133,7 @@ JAH - японський бренд. Надміцний пакет для смі
     <param name="Колір" unit="">Прозрачный</param>
     <param name="Ширина" unit="">55</param>
   <param name="Розмір">-</param><article>6304</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1171627982" available="true">
+  <offer id="1171627982" available="false">
     <url>https://polineo.in.ua/ua/p1171627982-paketi-dlya-smittya.html</url>
     <price>245.98</price>
     <currencyId>UAH</currencyId>
@@ -59173,7 +59173,7 @@ JAH - японський бренд. Надміцний пакет для смі
     <param name="Довжина" unit="">70</param>
     <param name="Колір" unit="">Прозрачный</param>
     <param name="Ширина" unit="">55</param>
-  <param name="Розмір">-</param><article>6305</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>6305</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1171627983" available="true">
     <url>https://polineo.in.ua/ua/p1171627983-paketi-dlya-smittya.html</url>
     <price>317.52</price>
@@ -63036,7 +63036,7 @@ Tовщина корпусу — 1,5 мм
 </description>
     <param name="Колір">Білий</param>
   <param name="Розмір">-</param><article>ZG-820W</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1291205625" available="true">
+  <offer id="1291205625" available="false">
     <url>https://polineo.in.ua/ua/p1291205625-visokoshvidkisna-susharka-dlya.html</url>
     <price>9195.39</price>
     <currencyId>UAH</currencyId>
@@ -63066,7 +63066,7 @@ Tовщина корпусу — 1,5 мм
 Габаритні розміри, мм: 295*175*315
 </description>
     <param name="Поверхня">Матова</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>ZG-914</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>ZG-914</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1291211611" available="false">
     <url>https://polineo.in.ua/ua/p1291211611-ultratonka-shvidkisna-elektrosusharka.html</url>
     <price>8422.31</price>
@@ -76366,7 +76366,7 @@ EU, OC стандарти безпеки
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>УДсалф.-160</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1405353859" available="true">
     <url>https://polineo.in.ua/ua/p1405353859-gigiyenichni-nakladki-unitaz.html</url>
-    <price>229.67</price>
+    <price>238.45</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341981</categoryId>
     <picture>https://images.prom.ua/3086419829_gigiyenichni-nakladki-na.jpg</picture>
@@ -76440,7 +76440,7 @@ EU, OC стандарти безпеки
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>Соляр-Б-100</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1405359039" available="true">
     <url>https://polineo.in.ua/ua/p1405359039-gigiyenichni-nakladki-unitaz.html</url>
-    <price>293.67</price>
+    <price>311.74</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341981</categoryId>
     <picture>https://images.prom.ua/3086436464_gigiyenichni-nakladki-na.jpg</picture>
@@ -168814,7 +168814,7 @@ o   Країна  ТМ "Apex" — Італія
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>D483White</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2519325548" available="true">
     <url>https://polineo.in.ua/ua/p2519325548-tablichka-poperedzhuvalna-oberezhno.html</url>
-    <price>391.56</price>
+    <price>527.10</price>
     <currencyId>UAH</currencyId>
     <categoryId>21342004</categoryId>
     <picture>https://images.prom.ua/6518405834_tablichka-poperedzhuvalna-oberezhno.jpg</picture>
@@ -173943,9 +173943,9 @@ Tовщина корпусу — 3 мм пластик
 	Країна-виробник : Іспанія
 </description>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>M23A</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="2796716602" available="false">
+  <offer id="2796716602" available="true">
     <url>https://polineo.in.ua/ua/p2796716602-paperovi-rushniki-tselyuloza.html</url>
-    <price>878.50</price>
+    <price>941.25</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/6890972610_paperovi-rushniki-tselyuloza.jpg</picture>
@@ -174005,7 +174005,7 @@ Tовщина корпусу — 3 мм пластик
     <param name="Тиснення">Так</param>
     <param name="Колір">Білий</param>
     <param name="Кількість в упаковці" unit="шт.">12</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>5921</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>5921</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2797063031" available="false">
     <url>https://polineo.in.ua/ua/p2797063031-susharka-dlya-ruk.html</url>
     <price>65260.00</price>
@@ -177475,9 +177475,9 @@ Eco Gonisa 36 — це надійний, зручний та екологічн�
     <param name="Тип кріплення">Універсальне</param>
     <param name="Матеріал">Пластик</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>A90710PO</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2851393225" available="false">
+  <offer id="2851393225" available="true">
     <url>https://polineo.in.ua/ua/p2851393225-paperovi-rushniki-tselyuloza.html</url>
-    <price>72.79</price>
+    <price>75.30</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/6890972610_paperovi-rushniki-tselyuloza.jpg</picture>
@@ -177537,7 +177537,7 @@ Eco Gonisa 36 — це надійний, зручний та екологічн�
     <param name="Тиснення">Так</param>
     <param name="Колір">Білий</param>
     <param name="Кількість в упаковці" unit="шт.">12</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>59211</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>59211</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2852182280" available="false">
     <url>https://polineo.in.ua/ua/p2852182280-dozator-ridkogo-mila.html</url>
     <price>2183.70</price>
@@ -196133,7 +196133,7 @@ IBC-контейнер SCHÜTZ RECONTAINER 1000 л — це надійне та 
     <param name="Матеріал насадки">Мікрофібра</param>
     <param name="Колір">Зелений</param>
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>TM163</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="3009559533" available="true">
+  <offer id="3009559533" available="false">
     <url>https://polineo.in.ua/ua/p3009559533-mop-sinij-mikrofibra.html</url>
     <price>205.82</price>
     <currencyId>UAH</currencyId>
@@ -196204,7 +196204,7 @@ IBC-контейнер SCHÜTZ RECONTAINER 1000 л — це надійне та 
 Не застосовувати пральні засоби з pH &amp;gt; 11. Для більш гігієнічного та ефективного прання рекомендується використовувати пральні сітки.</description>
     <param name="Колір">Синій</param>
     <param name="Матеріал насадки">Мікрофібра</param>
-  <vendor>No Brand</vendor><param name="Розмір">40см</param><article>PMEB40</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">40см</param><article>PMEB40</article><stock_quantity>0</stock_quantity></offer>
   <offer id="3009561899" available="true">
     <url>https://polineo.in.ua/ua/p3009561899-schitka-clothes.html</url>
     <price>156.88</price>
@@ -205072,7 +205072,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <vendor>No Brand</vendor><param name="Розмір">40 см</param><article>40023121</article><stock_quantity>50</stock_quantity></offer>
   <offer id="3209609991" available="true">
     <url>https://polineo.in.ua/ua/p3209609991-paperovi-rushniki-tselyuloza.html</url>
-    <price>1483.41</price>
+    <price>1631.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/7766779691_paperovi-rushniki-tselyuloza.jpg</picture>
@@ -205130,7 +205130,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>5922</article><stock_quantity>50</stock_quantity></offer>
   <offer id="3209682862" available="true">
     <url>https://polineo.in.ua/ua/p3209682862-paperovi-rushniki-tselyuloza.html</url>
-    <price>75.30</price>
+    <price>81.58</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/7766779691_paperovi-rushniki-tselyuloza.jpg</picture>
@@ -206394,7 +206394,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
   <offer id="3292945839" available="true">
     <url>https://polineo.in.ua/ua/p3292945839-komplekt-dlya-ochischennya.html</url>
-    <price>1211.08</price>
+    <price>1128.25</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7929266562_komplekt-dlya-ochischennya.jpg</picture>
@@ -207634,7 +207634,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <stock_quantity>50</stock_quantity><article>POL-3308011745</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
-  <offer id="3309324951" available="true">
+  <offer id="3309324951" available="false">
     <url>https://polineo.in.ua/ua/p3309324951-komplekt-dlya-ochischennya.html</url>
     <price>1128.25</price>
     <currencyId>UAH</currencyId>
@@ -207760,7 +207760,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
  </description>
     <param name="Матеріал" unit="">Телескоп -пофарбована сталь , стяжка - пластик, щітка - пластик</param>
-  <stock_quantity>50</stock_quantity><article>POL-3309324951</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <stock_quantity>0</stock_quantity><article>POL-3309324951</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
   <offer id="3309353668" available="true">
     <url>https://polineo.in.ua/ua/p3309353668-komplekt-dlya-ochischennya.html</url>
     <price>914.90</price>
