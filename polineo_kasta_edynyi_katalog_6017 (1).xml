@@ -2194,9 +2194,9 @@
     <param name="Вес (кг)" unit="">1,5</param>
     <param name="Материал корпуса" unit="">Металл, покрытый серой краской</param>
   <param name="Розмір">-</param><article>M812G</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533720024" available="true">
+  <offer id="533720024" available="false">
     <url>https://polineo.in.ua/ua/p533720024-nakladki-unitaz-maxi.html</url>
-    <price>308.73</price>
+    <price>345.13</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341981</categoryId>
     <picture>https://images.prom.ua/2948455423_nakladki-na-unitaz.jpg</picture>
@@ -2222,7 +2222,7 @@
     <param name="Кількість в упаковці" unit="шт.">250</param>
     <param name="Складка">1/2</param>
     <param name="Колір">Білий</param>
-  <param name="Розмір">-</param><article>ТС 250</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>ТС 250</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533720026" available="true">
     <url>https://polineo.in.ua/ua/p533720026-dozator-mila-ridkogo.html</url>
     <price>2360.66</price>
@@ -3082,9 +3082,9 @@ pH - 10,2 ± 1
     <param name="Тип" unit="">Ведро без крышки</param>
     <param name="Установка урны" unit="">Переносная</param>
   <param name="Розмір">-</param><article>309M</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533720107" available="true">
+  <offer id="533720107" available="false">
     <url>https://polineo.in.ua/ua/p533720107-paperovi-rushniki-3200.html</url>
-    <price>1896.31</price>
+    <price>2008.00</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/2945903432_paperovi-rushniki-3200.jpg</picture>
@@ -3114,7 +3114,7 @@ pH - 10,2 ± 1
     <param name="Матеріал основи">Целюлоза</param>
     <param name="Тип складання">V (Z-Z)-укладання</param>
     <param name="Колір">Білий</param>
-  <param name="Розмір">-</param><article>P123</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>P123</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533720108" available="true">
     <url>https://polineo.in.ua/ua/p533720108-trimach-gigenicheskih-paketiv.html</url>
     <price>923.68</price>
@@ -5086,7 +5086,7 @@ CE, UL, СВ, RoHS.</description>
   <param name="Колір">Комбінований</param><param name="Розмір">35 см</param><article>CPA246</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533720780" available="false">
     <url>https://polineo.in.ua/ua/p533720780-rushniki-paperovi-zeleni.html</url>
-    <price>1393.05</price>
+    <price>1556.20</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/788570211_rushniki-paperovi-zeleni.jpg</picture>
@@ -7134,7 +7134,7 @@ pH - 6,8 ± 1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">40 см</param><article>TCH102020</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533720930" available="false">
     <url>https://polineo.in.ua/ua/p533720930-rushniki-paperovi-siri.html</url>
-    <price>1393.05</price>
+    <price>1556.20</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/2945291871_rushniki-paperovi-siri.jpg</picture>
@@ -8262,7 +8262,7 @@ Tовщина корпусу — 3 мм пластик
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Солярис-М</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533721501" available="true">
     <url>https://polineo.in.ua/ua/p533721501-nakladki-unitaz-mini.html</url>
-    <price>251.00</price>
+    <price>282.38</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341981</categoryId>
     <picture>https://images.prom.ua/2948443275_nakladki-na-unitaz.jpg</picture>
@@ -8475,7 +8475,7 @@ Tовщина корпусу — 3 мм пластик
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>ES0965C</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533721532" available="false">
     <url>https://polineo.in.ua/ua/p533721532-servetki-kosmetichni-dlya.html</url>
-    <price>97.89</price>
+    <price>116.72</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/788576455_servetki-kosmetichni-dlya.jpg</picture>
@@ -8682,7 +8682,7 @@ pH - 9,0 ± 1
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>0H003950</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533721592" available="false">
     <url>https://polineo.in.ua/ua/p533721592-paperovi-rulonni-rushniki.html</url>
-    <price>1317.75</price>
+    <price>1448.27</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2947607620_paperovi-rulonni-rushniki.jpg</picture>
@@ -8832,7 +8832,7 @@ pH - 9,0 ± 1
   <param name="Розмір">-</param><article>16-00біл.</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533721626" available="false">
     <url>https://polineo.in.ua/ua/p533721626-rushniki-paperovi-pach160.html</url>
-    <price>1867.44</price>
+    <price>2058.20</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/2945912240_rushniki-paperovi-20.jpg</picture>
@@ -9717,7 +9717,7 @@ pH - 9,0 ± 1
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>8702</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533721715" available="false">
     <url>https://polineo.in.ua/ua/p533721715-rushniki-paperovi-skladka.html</url>
-    <price>1682.96</price>
+    <price>1857.40</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/2945284339_rushniki-paperovi-v-skladka.jpg</picture>
@@ -9820,7 +9820,7 @@ pH - 9,0 ± 1
   <param name="Розмір">-</param><article>562WIN</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533721723" available="false">
     <url>https://polineo.in.ua/ua/p533721723-rushniki-ruloni-midi.html</url>
-    <price>1602.64</price>
+    <price>1762.02</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/788579771_rushniki-v-ruloni.jpg</picture>
@@ -10114,7 +10114,7 @@ pH - 9,0 ± 1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>FRA-50169</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533721743" available="false">
     <url>https://polineo.in.ua/ua/p533721743-153-rushniki-rulonni.html</url>
-    <price>1805.95</price>
+    <price>1990.43</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/788580212_p-153-rushniki-rulonni.jpg</picture>
@@ -11911,9 +11911,9 @@ Tовщина корпусу — 3 мм пластик
 Країна-виробник — Італія</description>
     <param name="Стан">Новий</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>1065V</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533722191" available="false">
+  <offer id="533722191" available="true">
     <url>https://polineo.in.ua/ua/p533722191-vidro-ruchkoyu.html</url>
-    <price>209.59</price>
+    <price>251.00</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341961</categoryId>
     <picture>https://images.prom.ua/788583953_vidro-z-ruchkoyu.jpg</picture>
@@ -11936,7 +11936,7 @@ Tовщина корпусу — 3 мм пластик
     <param name="Тип">Відро без кришки</param>
     <param name="Матеріал">Пластик</param>
     <param name="Колір" unit="">Зелений</param>
-  <param name="Розмір">-</param><article>ВП-12</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Розмір">-</param><article>ВП-12</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533722195" available="true">
     <url>https://polineo.in.ua/ua/p533722195-filtr-poliesteru-pilozbirnik.html</url>
     <price>523.34</price>
@@ -13102,7 +13102,7 @@ pH - 8,4 ± 1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>MULTI ORANGE</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533722335" available="false">
     <url>https://polineo.in.ua/ua/p533722335-rushniki-paperovi-basic.html</url>
-    <price>1611.42</price>
+    <price>1782.10</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/788585912_rushniki-paperovi-basic.jpg</picture>
@@ -13992,9 +13992,9 @@ pH - 8,4 ± 1
 </description>
     <param name="Тип">Підставка для губки/мочалки</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>FRA-20638</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533722864" available="true">
+  <offer id="533722864" available="false">
     <url>https://polineo.in.ua/ua/p533722864-v303-tualetnij-papir.html</url>
-    <price>1347.87</price>
+    <price>1479.65</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/788587518_v303-tualetnij-papir.jpg</picture>
@@ -14019,7 +14019,7 @@ pH - 8,4 ± 1
     <param name="Матеріал основи">Макулатура</param>
     <param name="Тип туалетного паперу">Листова</param>
     <param name="Колір">Сірий</param>
-  <param name="Розмір">-</param><article>В303</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>В303</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533722870" available="true">
     <url>https://polineo.in.ua/ua/p533722870-elektrosusharka-dlya-ruk.html</url>
     <price>20393.75</price>
@@ -15190,7 +15190,7 @@ pH - 8,4 ± 1
   <param name="Розмір">-</param><article>Panda</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533723029" available="false">
     <url>https://polineo.in.ua/ua/p533723029-rulonni-rushniki-mini.html</url>
-    <price>2026.83</price>
+    <price>2228.88</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/788577101_rulonni-rushniki-mini.jpg</picture>
@@ -17702,7 +17702,7 @@ EAN код: 8020090027093
   <param name="Розмір">-</param><article>SelpakA</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533723500" available="false">
     <url>https://polineo.in.ua/ua/p533723500-prostiradlo-kanapi-mediprost.html</url>
-    <price>263.55</price>
+    <price>294.93</price>
     <currencyId>UAH</currencyId>
     <categoryId>92136466</categoryId>
     <picture>https://images.prom.ua/2948347860_prostiradlo-kanapi-mediprost.jpg</picture>
@@ -18247,7 +18247,7 @@ Tовщина корпусу — 1,5 мм
   <param name="Колір">Комбінований</param><article>500110</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533723541" available="false">
     <url>https://polineo.in.ua/ua/p533723541-rushniki-paperovi-basic.html</url>
-    <price>1541.14</price>
+    <price>1706.80</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/788585912_rushniki-paperovi-basic.jpg</picture>
@@ -18365,9 +18365,9 @@ Tовщина корпусу — 1,5 мм
     <param name="Артикул" unit="">3503</param>
     <param name="Объем, л" unit="">6</param>
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>3503</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533723553" available="false">
+  <offer id="533723553" available="true">
     <url>https://polineo.in.ua/ua/p533723553-fra-10361-vidro.html</url>
-    <price>502.00</price>
+    <price>564.75</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341961</categoryId>
     <picture>https://images.prom.ua/788594048_fra-10361-vidro-z.jpg</picture>
@@ -18381,7 +18381,7 @@ Tовщина корпусу — 1,5 мм
     <param name="Артикул" unit="">FRA-10361</param>
     <param name="Объем, л" unit="">15</param>
     <param name="Страна происхождения" unit="">Италия</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>FRA-10361</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>FRA-10361</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533723554" available="false">
     <url>https://polineo.in.ua/ua/p533723554-vizok-green-hotel.html</url>
     <price>29931.75</price>
@@ -18433,9 +18433,9 @@ pH - 11,1 ± 1
     <param name="Основне призначення засобу">Универсальное</param>
     <param name="Об`єм" unit="мл">10000</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>D.M.</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533723559" available="true">
+  <offer id="533723559" available="false">
     <url>https://polineo.in.ua/ua/p533723559-prostiradlo-kuhonne-mediprost.html</url>
-    <price>384.03</price>
+    <price>389.05</price>
     <currencyId>UAH</currencyId>
     <categoryId>92136466</categoryId>
     <picture>https://images.prom.ua/2948321084_prostiradlo-kuhonne-mediprost.jpg</picture>
@@ -18472,7 +18472,7 @@ pH - 11,1 ± 1
     <param name="Диаметр гильзы" unit="мм">45</param>
     <param name="Вес рулона/пачки" unit="г">1.2</param>
     <param name="Кількість в упаковці" unit="">9</param>
-  <param name="Розмір">-</param><article>P173</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>P173</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533723560" available="true">
     <url>https://polineo.in.ua/ua/p533723560-vidro-nerzhaviyuchoyi-stali.html</url>
     <price>601.15</price>
@@ -19809,7 +19809,7 @@ pH - 11,1 ± 1
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>DJ0040CS</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533723763" available="true">
     <url>https://polineo.in.ua/ua/p533723763-servetki-kosmetichni-dlya.html</url>
-    <price>96.64</price>
+    <price>106.68</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2952290986_servetki-kosmetichni-dlya.jpg</picture>
@@ -23344,7 +23344,7 @@ Tовщина корпусу — 1,5 мм
   <param name="Розмір">-</param><article>M03AB</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533724126" available="false">
     <url>https://polineo.in.ua/ua/p533724126-rushniki-promislovi-protirkovi.html</url>
-    <price>1383.01</price>
+    <price>1524.83</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/788602215_rushniki-promislovi-protirkovi.jpg</picture>
@@ -25317,7 +25317,7 @@ pH - 2,3 ± 1
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>I.S.W.C.</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533724340" available="false">
     <url>https://polineo.in.ua/ua/p533724340-p099-paperovi-rushniki.html</url>
-    <price>1428.19</price>
+    <price>1568.75</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/2945275490_p099-paperovi-rushniki.jpg</picture>
@@ -33754,7 +33754,7 @@ pH - 8
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35см</param><article>11692</article><stock_quantity>50</stock_quantity></offer>
   <offer id="728121241" available="false">
     <url>https://polineo.in.ua/ua/p728121241-rushniki-ruloni-midi.html</url>
-    <price>3145.03</price>
+    <price>3461.29</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/1216853793_rushniki-v-ruloni.jpg</picture>
@@ -35726,7 +35726,7 @@ CHH20
     <param name="Дополнительные характеристики" unit="">для мопа со вставками</param>
     <param name="Матеріал" unit="">Пластик</param>
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>S030584</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="751744364" available="true">
+  <offer id="751744364" available="false">
     <url>https://polineo.in.ua/ua/p751744364-ruchka-teleskopichna-plastik.html</url>
     <price>991.45</price>
     <currencyId>UAH</currencyId>
@@ -35745,7 +35745,7 @@ CHH20
     <param name="Артикул" unit="">1055</param>
     <param name="Матеріал" unit="">Пластик</param>
     <param name="Стан" unit="">Новое</param>
-  <vendor>No Brand</vendor><param name="Розмір">2м</param><article>1055</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">2м</param><article>1055</article><stock_quantity>0</stock_quantity></offer>
   <offer id="751839863" available="true">
     <url>https://polineo.in.ua/ua/p751839863-shubka-zminna-poliestr.html</url>
     <price>559.73</price>
@@ -49880,7 +49880,7 @@ pH - 9
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>M050R02N10220</article><stock_quantity>0</stock_quantity></offer>
   <offer id="908922527" available="false">
     <url>https://polineo.in.ua/ua/p908922527-rushniki-rulonni-midi.html</url>
-    <price>14002.04</price>
+    <price>1593.85</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2947801055_rushniki-rulonni-midi.jpg</picture>
@@ -49959,7 +49959,7 @@ Primary packing - 250х530х120 mm / 0,41 kg, Secondary packing - 1050х330х250
   <param name="Розмір">-</param><article>C51</article><stock_quantity>50</stock_quantity></offer>
   <offer id="909069682" available="false">
     <url>https://polineo.in.ua/ua/p909069682-402-rushniki-paperovi.html</url>
-    <price>1656.60</price>
+    <price>1832.30</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/1632119767_r-402-rushniki.jpg</picture>
@@ -55309,7 +55309,7 @@ Tовщина корпусу — 1,5 мм
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>1500</article><stock_quantity>50</stock_quantity></offer>
   <offer id="987661002" available="true">
     <url>https://polineo.in.ua/ua/p987661002-nakladki-unitaz-mini.html</url>
-    <price>188.25</price>
+    <price>207.08</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341981</categoryId>
     <picture>https://images.prom.ua/2948432807_nakladki-na-unitaz.jpg</picture>
@@ -55652,7 +55652,7 @@ Tовщина корпусу — 1,5 мм
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>Point</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1073259114" available="false">
     <url>https://polineo.in.ua/ua/p1073259114-tualetnij-papir-pachtsi.html</url>
-    <price>2704.53</price>
+    <price>2986.90</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/2060186162_tualetnij-papir-v.jpg</picture>
@@ -58683,9 +58683,9 @@ R67 Пара можуть викликати сонливість і запам�
     <param name="Тип сміттєвого відра">З педаллю</param>
     <param name="Колір">Бежевий</param>
   <param name="Розмір">-</param><article>4560</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1171627961" available="false">
+  <offer id="1171627961" available="true">
     <url>https://polineo.in.ua/ua/p1171627961-smittyevij-bak-90l.html</url>
-    <price>1982.90</price>
+    <price>2484.90</price>
     <currencyId>UAH</currencyId>
     <categoryId>86799055</categoryId>
     <picture>https://images.prom.ua/2353437519_smittyevij-bak-90l.jpg</picture>
@@ -58712,7 +58712,7 @@ R67 Пара можуть викликати сонливість і запам�
     <param name="Тип">Бак для сміття</param>
     <param name="Кришка" unit="">есть</param>
     <param name="Колір" unit="">Комбінований</param>
-  <param name="Розмір">-</param><article>3326</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Розмір">-</param><article>3326</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1171627963" available="true">
     <url>https://polineo.in.ua/ua/p1171627963-bak-dlya-smittya.html</url>
     <price>3059.69</price>
@@ -58916,7 +58916,7 @@ R67 Пара можуть викликати сонливість і запам�
   <param name="Розмір">-</param><article>5056</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1171627970" available="false">
     <url>https://polineo.in.ua/ua/p1171627970-bak-dlya-smittya.html</url>
-    <price>1685.47</price>
+    <price>1907.60</price>
     <currencyId>UAH</currencyId>
     <categoryId>86799055</categoryId>
     <picture>https://images.prom.ua/2997930251_bak-dlya-smittya.jpg</picture>
@@ -59215,9 +59215,9 @@ JAH - японський бренд. Надміцний пакет для смі
     <param name="Колір" unit="">Прозрачный</param>
     <param name="Ширина" unit="">65</param>
   <param name="Розмір">-</param><article>6306</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1171627987" available="false">
+  <offer id="1171627987" available="true">
     <url>https://polineo.in.ua/ua/p1171627987-smittyevij-bak-90l.html</url>
-    <price>1911.37</price>
+    <price>2484.90</price>
     <currencyId>UAH</currencyId>
     <categoryId>86799055</categoryId>
     <picture>https://images.prom.ua/2353447079_smittyevij-bak-90l.jpg</picture>
@@ -59243,7 +59243,7 @@ JAH - японський бренд. Надміцний пакет для смі
     <param name="Об`єм" unit="л">90</param>
     <param name="Тип">Бак для сміття</param>
     <param name="Кришка" unit="">есть</param>
-  <param name="Колір">Сірий</param><param name="Розмір">-</param><article>2592</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Колір">Сірий</param><param name="Розмір">-</param><article>2592</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1171627992" available="false">
     <url>https://polineo.in.ua/ua/p1171627992-vidro-dlya-smittya.html</url>
     <price>3569.22</price>
@@ -63359,7 +63359,7 @@ Tовщина корпусу — 1,5 мм
   <param name="Розмір">-</param><article>5224</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1296131002" available="false">
     <url>https://polineo.in.ua/ua/p1296131002-prostiradlo-kuhonne-mediprost.html</url>
-    <price>409.13</price>
+    <price>363.95</price>
     <currencyId>UAH</currencyId>
     <categoryId>92136466</categoryId>
     <picture>https://images.prom.ua/2948347860_prostiradlo-kuhonne-mediprost.jpg</picture>
@@ -63585,9 +63585,9 @@ Tовщина корпусу — 1,5 мм
     <param name="Форма">Кругла</param>
     <param name="Ширина" unit="мм">215</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>10337</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1319066839" available="false">
+  <offer id="1319066839" available="true">
     <url>https://polineo.in.ua/ua/p1319066839-vidro-dlya-smittya.html</url>
-    <price>362.70</price>
+    <price>552.20</price>
     <currencyId>UAH</currencyId>
     <categoryId>86799055</categoryId>
     <picture>https://images.prom.ua/2808647914_vidro-dlya-smittya.jpg</picture>
@@ -63632,7 +63632,7 @@ Tовщина корпусу — 1,5 мм
     <param name="Форма">Кругла</param>
     <param name="Колір">Сірий</param>
     <param name="Ширина" unit="мм">215</param>
-  <param name="Розмір">-</param><article>10338</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Розмір">-</param><article>10338</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1319066841" available="true">
     <url>https://polineo.in.ua/ua/p1319066841-vidro-dlya-smittya.html</url>
     <price>554.71</price>
@@ -69524,9 +69524,9 @@ pH - 7,8±1
 </description>
     <param name="Колір">Білий</param>
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>B945</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1361565900" available="false">
+  <offer id="1361565900" available="true">
     <url>https://polineo.in.ua/ua/p1361565900-tualetnij-papir-pachtsi.html</url>
-    <price>1805.95</price>
+    <price>1995.45</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/2945219813_tualetnij-papir-u.jpg</picture>
@@ -69550,10 +69550,10 @@ pH - 7,8±1
 Відпускна одиниця - ящик
 Країна-виробник - Україна
 </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>В301</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>В301</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1361572481" available="false">
     <url>https://polineo.in.ua/ua/p1361572481-rushniki-paperovi-basic.html</url>
-    <price>1270.06</price>
+    <price>1405.60</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2945256096_rushniki-paperovi-basic.jpg</picture>
@@ -69751,7 +69751,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>50910</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1362252582" available="false">
     <url>https://polineo.in.ua/ua/p1362252582-rushnik-ruloni-kuhonnij.html</url>
-    <price>178.84</price>
+    <price>198.29</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2947540478_rushnik-v-ruloni.jpg</picture>
@@ -69781,7 +69781,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>140010</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1362286417" available="false">
     <url>https://polineo.in.ua/ua/p1362286417-rushniki-ruloni-basic.html</url>
-    <price>2025.57</price>
+    <price>2228.88</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2947626914_rushniki-v-ruloni.jpg</picture>
@@ -69808,9 +69808,9 @@ pH - 7,8±1
 Країна-виробник - Україна
 </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>144300</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1362290968" available="false">
+  <offer id="1362290968" available="true">
     <url>https://polineo.in.ua/ua/p1362290968-rushnik-ruloni-kuhonnij.html</url>
-    <price>254.77</price>
+    <price>281.12</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2947640647_rushnik-v-ruloni.jpg</picture>
@@ -69837,7 +69837,7 @@ pH - 7,8±1
 Країна-виробник Україна
 </description>
     <param name="Тип">Рушник</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>150010</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>150010</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1362322671" available="false">
     <url>https://polineo.in.ua/ua/p1362322671-rushniki-ruloni-basic.html</url>
     <price>1869.95</price>
@@ -69868,9 +69868,9 @@ pH - 7,8±1
 
  </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>P1433</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1362345019" available="true">
+  <offer id="1362345019" available="false">
     <url>https://polineo.in.ua/ua/p1362345019-rushniki-ruloni-basic.html</url>
-    <price>1542.40</price>
+    <price>1699.27</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2947815263_rushniki-v-ruloni.jpg</picture>
@@ -69897,10 +69897,10 @@ pH - 7,8±1
 Країна-виробник - Україна
 </description>
     <param name="Колір">Зелений</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>P1522</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>P1522</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1362360921" available="false">
     <url>https://polineo.in.ua/ua/p1362360921-rushniki-ruloni-premium.html</url>
-    <price>2202.53</price>
+    <price>2422.15</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2947626914_rushniki-v-ruloni.jpg</picture>
@@ -69926,7 +69926,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>P185</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1362365974" available="false">
     <url>https://polineo.in.ua/ua/p1362365974-rushniki-ruloni-premium.html</url>
-    <price>1762.02</price>
+    <price>1950.27</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2947626914_rushniki-v-ruloni.jpg</picture>
@@ -69952,7 +69952,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>P187</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1362456265" available="false">
     <url>https://polineo.in.ua/ua/p1362456265-rushniki-promislovi-protiralni.html</url>
-    <price>1326.54</price>
+    <price>1462.08</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2948132176_rushniki-promislovi-protiralni.jpg</picture>
@@ -69980,9 +69980,9 @@ pH - 7,8±1
 
  </description>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>160010</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1362465638" available="true">
+  <offer id="1362465638" available="false">
     <url>https://polineo.in.ua/ua/p1362465638-rushniki-promislovi-protiralni.html</url>
-    <price>1266.30</price>
+    <price>1395.56</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2948132176_rushniki-promislovi-protiralni.jpg</picture>
@@ -70007,10 +70007,10 @@ pH - 7,8±1
 Відпускна одиниця - пакунок
 Країна-виробник - Україна
 </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>160020</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>160020</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1362473906" available="false">
     <url>https://polineo.in.ua/ua/p1362473906-rushniki-promislovi-protiralni.html</url>
-    <price>1216.10</price>
+    <price>1340.34</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/2948132176_rushniki-promislovi-protiralni.jpg</picture>
@@ -70039,7 +70039,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>160030</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1362495290" available="true">
     <url>https://polineo.in.ua/ua/p1362495290-servetki-protiralni-23h25sm.html</url>
-    <price>115.46</price>
+    <price>128.01</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2948246042_servetki-protiralni-23h25sm.jpg</picture>
@@ -70298,7 +70298,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>C404</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1363438667" available="true">
     <url>https://polineo.in.ua/ua/p1363438667-servetki-kosmetichni.html</url>
-    <price>60.24</price>
+    <price>66.52</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2952239578_servetki-kosmetichni.jpg</picture>
@@ -70321,9 +70321,9 @@ pH - 7,8±1
 Країна-виробник - Україна
 </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>S880</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1363443437" available="false">
+  <offer id="1363443437" available="true">
     <url>https://polineo.in.ua/ua/p1363443437-servetki-kosmetichni.html</url>
-    <price>74.05</price>
+    <price>82.83</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2952239578_servetki-kosmetichni.jpg</picture>
@@ -70345,10 +70345,10 @@ pH - 7,8±1
 Відпускна одиниця - пачка
 Країна-виробник - Україна
 </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>S899</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1363451538" available="false">
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>S899</article><stock_quantity>50</stock_quantity></offer>
+  <offer id="1363451538" available="true">
     <url>https://polineo.in.ua/ua/p1363451538-servetki-kosmetichni-logo.html</url>
-    <price>76.56</price>
+    <price>85.34</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2952283279_servetki-kosmetichni-no.jpg</picture>
@@ -70371,10 +70371,10 @@ pH - 7,8±1
 Відпускна одиниця - коробочка
 Країна-виробник - Україна
 </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>S980</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1363457462" available="false">
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>S980</article><stock_quantity>50</stock_quantity></offer>
+  <offer id="1363457462" available="true">
     <url>https://polineo.in.ua/ua/p1363457462-servetki-kosmetichni-premium.html</url>
-    <price>96.64</price>
+    <price>106.68</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2952288519_servetki-kosmetichni-premium.jpg</picture>
@@ -70397,7 +70397,7 @@ pH - 7,8±1
 Відпускна одиниця - коробочка
 Країна-виробник - Україна
 </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>S999</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>S999</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1365057121" available="false">
     <url>https://polineo.in.ua/ua/p1365057121-osnova-wet-system.html</url>
     <price>3385.99</price>
@@ -80091,7 +80091,7 @@ pH - 4
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>MM010P0A000</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1474114629" available="false">
     <url>https://polineo.in.ua/ua/p1474114629-tualetnij-papir-pachtsi.html</url>
-    <price>1479.65</price>
+    <price>1631.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/3316503363_tualetnij-papir-v.jpg</picture>
@@ -94266,9 +94266,9 @@ pH - 4
     <param name="Форма сидіння" unit="">прямоугольная</param>
     <param name="Ширина стільця" unit="мм">530</param>
   <param name="Розмір">-</param><article>2484</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1630166062" available="false">
+  <offer id="1630166062" available="true">
     <url>https://polineo.in.ua/ua/p1630166062-kontejner-fresh-box.html</url>
-    <price>168.17</price>
+    <price>1179.70</price>
     <currencyId>UAH</currencyId>
     <categoryId>118642614</categoryId>
     <picture>https://images.prom.ua/2505612322_kontejner-fresh-box.jpg</picture>
@@ -94307,7 +94307,7 @@ pH - 4
     <param name="Зберігання в морозильній камері">Так</param>
     <param name="Зберігання в холодильнику">Так</param>
     <param name="Колір">Прозорий</param>
-  <param name="Розмір">-</param><article>5224</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Розмір">-</param><article>5224</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1630166063" available="false">
     <url>https://polineo.in.ua/ua/p1630166063-kontejner-fresh-box.html</url>
     <price>217.12</price>
@@ -139929,7 +139929,7 @@ IP23
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">130 см</param><article>ALV292</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1781098908" available="false">
     <url>https://polineo.in.ua/ua/p1781098908-tualetnij-papir-pachtsi.html</url>
-    <price>1681.70</price>
+    <price>1849.87</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/4307051658_tualetnij-papir-u.jpg</picture>
@@ -146589,7 +146589,7 @@ steel-to-rubber/ є
   <param name="Колір">Комбінований</param><param name="Розмір">40 см</param><article>00000862U</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1867576873" available="false">
     <url>https://polineo.in.ua/ua/p1867576873-tualetnij-papir-pachtsi.html</url>
-    <price>1656.60</price>
+    <price>1823.52</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/4593057486_tualetnij-papir-u.jpg</picture>
@@ -151142,9 +151142,9 @@ CHH-7704. Портативний (автономний) мобільний ст�
     <param name="Стан" unit="">Новое</param>
     <param name="Тип" unit="">Контейнер</param>
   <param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20079</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1982363819" available="false">
+  <offer id="1982363819" available="true">
     <url>https://polineo.in.ua/ua/p1982363819-kontejner-easy-prozorij.html</url>
-    <price>228.41</price>
+    <price>251.00</price>
     <currencyId>UAH</currencyId>
     <categoryId>118642614</categoryId>
     <picture>https://images.prom.ua/4971526599_kontejner-easy-5.jpg</picture>
@@ -151184,10 +151184,10 @@ CHH-7704. Портативний (автономний) мобільний ст�
     <param name="Об`єм" unit="">5</param>
     <param name="Стан" unit="">Новое</param>
     <param name="Тип" unit="">Контейнер</param>
-  <param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20076</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1982363820" available="false">
+  <param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20076</article><stock_quantity>50</stock_quantity></offer>
+  <offer id="1982363820" available="true">
     <url>https://polineo.in.ua/ua/p1982363820-kontejner-easy-140.html</url>
-    <price>2881.48</price>
+    <price>3162.60</price>
     <currencyId>UAH</currencyId>
     <categoryId>118642614</categoryId>
     <picture>https://images.prom.ua/4971526607_kontejner-easy-140.jpg</picture>
@@ -151225,7 +151225,7 @@ CHH-7704. Портативний (автономний) мобільний ст�
     <param name="Об`єм" unit="">140</param>
     <param name="Стан" unit="">Новое</param>
     <param name="Тип" unit="">Контейнер</param>
-  <param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20084</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20084</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1983694472" available="true">
     <url>https://polineo.in.ua/ua/p1983694472-mishki-dlya-smittya.html</url>
     <price>75.30</price>
@@ -152113,9 +152113,9 @@ CHH-7704. Портативний (автономний) мобільний ст�
     <param name="Стан" unit="">Новое</param>
     <param name="Тип" unit="">Контейнер</param>
   <vendor>No Brand</vendor><param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20078</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="2002757916" available="false">
+  <offer id="2002757916" available="true">
     <url>https://polineo.in.ua/ua/p2002757916-kontejner-easy-prozorij.html</url>
-    <price>798.18</price>
+    <price>878.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>118642614</categoryId>
     <picture>https://images.prom.ua/5044842718_kontejner-easy-32.jpg</picture>
@@ -152159,8 +152159,8 @@ CHH-7704. Портативний (автономний) мобільний ст�
     <param name="Об`єм" unit="">32</param>
     <param name="Стан" unit="">Новое</param>
     <param name="Тип" unit="">Контейнер</param>
-  <vendor>No Brand</vendor><param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20080</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="2002757917" available="false">
+  <vendor>No Brand</vendor><param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20080</article><stock_quantity>50</stock_quantity></offer>
+  <offer id="2002757917" available="true">
     <url>https://polineo.in.ua/ua/p2002757917-kontejner-easy-kolesah.html</url>
     <price>1211.08</price>
     <currencyId>UAH</currencyId>
@@ -152204,7 +152204,7 @@ CHH-7704. Портативний (автономний) мобільний ст�
     <param name="Об`єм" unit="">46</param>
     <param name="Стан" unit="">Новое</param>
     <param name="Тип" unit="">Контейнер</param>
-  <vendor>No Brand</vendor><param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20081</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20081</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2002757918" available="false">
     <url>https://polineo.in.ua/ua/p2002757918-kontejner-easy-kolesah.html</url>
     <price>1196.02</price>
@@ -152250,9 +152250,9 @@ CHH-7704. Портативний (автономний) мобільний ст�
     <param name="Стан" unit="">Новое</param>
     <param name="Тип" unit="">Контейнер</param>
   <vendor>No Brand</vendor><param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20082</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="2002757919" available="false">
+  <offer id="2002757919" available="true">
     <url>https://polineo.in.ua/ua/p2002757919-kontejner-easy-kolesah.html</url>
-    <price>1418.15</price>
+    <price>1556.20</price>
     <currencyId>UAH</currencyId>
     <categoryId>118642614</categoryId>
     <picture>https://images.prom.ua/5044842723_kontejner-easy-80.jpg</picture>
@@ -152294,7 +152294,7 @@ CHH-7704. Портативний (автономний) мобільний ст�
     <param name="Об`єм" unit="">80</param>
     <param name="Стан" unit="">Новое</param>
     <param name="Тип" unit="">Контейнер</param>
-  <vendor>No Brand</vendor><param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20083</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Прозорий</param><param name="Розмір">-</param><article>20083</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2002757920" available="false">
     <url>https://polineo.in.ua/ua/p2002757920-kontejner-wow-chornij.html</url>
     <price>417.92</price>
@@ -157540,7 +157540,7 @@ Urinex не можна використовувати для чищення кр
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">40см</param><article>0000A210B</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2293315441" available="true">
     <url>https://polineo.in.ua/ua/p2293315441-servetki-kosmetichni-premium.html</url>
-    <price>143.07</price>
+    <price>158.13</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/6117990274_servetki-kosmetichni-premium.jpg</picture>
@@ -165306,7 +165306,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Колір">Комбінований</param><param name="Розмір">43х13 см</param><article>Д 09919New</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2414858679" available="false">
     <url>https://polineo.in.ua/ua/p2414858679-rushniki-paperovi-eco.html</url>
-    <price>1523.57</price>
+    <price>1694.25</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/6367560283_rushniki-paperovi-eco.jpg</picture>
@@ -165370,7 +165370,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Розмір">-</param><article>P120</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2414861729" available="false">
     <url>https://polineo.in.ua/ua/p2414861729-rushniki-paperovi-eco.html</url>
-    <price>1690.49</price>
+    <price>1882.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/6367584479_rushniki-paperovi-eco.jpg</picture>
@@ -165440,7 +165440,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Розмір">-</param><article>P129</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2414872198" available="false">
     <url>https://polineo.in.ua/ua/p2414872198-rushniki-paperovi-eco.html</url>
-    <price>1620.21</price>
+    <price>1782.10</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/6367603478_rushniki-paperovi-eco.jpg</picture>
@@ -165714,9 +165714,9 @@ o   Країна  ТМ "Apex" — Італія
     <param name="Колір">Синій</param>
     <param name="Тип">Ручка</param>
   <param name="Розмір">28 см</param><article>Д A10170</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2416301424" available="false">
+  <offer id="2416301424" available="true">
     <url>https://polineo.in.ua/ua/p2416301424-zapaska-dlya-shvabri.html</url>
-    <price>115.46</price>
+    <price>190.76</price>
     <currencyId>UAH</currencyId>
     <categoryId>21342015</categoryId>
     <picture>https://images.prom.ua/6370261437_zapaska-dlya-shvabri.jpg</picture>
@@ -165793,7 +165793,7 @@ o   Країна  ТМ "Apex" — Італія
 
 </description>
     <param name="Колір">Білий</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>Д 84187</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>Д 84187</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2416323239" available="true">
     <url>https://polineo.in.ua/ua/p2416323239-zapaska-dlya-shvabri.html</url>
     <price>174.45</price>
@@ -172965,7 +172965,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Колір">Комбінований</param><param name="Розмір">30мм</param><article>S010004</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2792255564" available="false">
     <url>https://polineo.in.ua/ua/p2792255564-tualetnij-papir-pachtsi.html</url>
-    <price>1479.65</price>
+    <price>1631.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/6884010155_tualetnij-papir-u.jpg</picture>
@@ -173028,7 +173028,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Розмір">-</param><article>B306</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2792306618" available="true">
     <url>https://polineo.in.ua/ua/p2792306618-servetki-kosmetichni-premium.html</url>
-    <price>143.07</price>
+    <price>158.13</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/6884066138_servetki-kosmetichni-premium.jpg</picture>
@@ -173093,7 +173093,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>999153</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2792308189" available="true">
     <url>https://polineo.in.ua/ua/p2792308189-prostiradla-kushetochni-babymed.html</url>
-    <price>307.48</price>
+    <price>308.73</price>
     <currencyId>UAH</currencyId>
     <categoryId>92136466</categoryId>
     <picture>https://images.prom.ua/6884067307_prostiradla-kushetochni-babymed.jpg</picture>
@@ -173212,7 +173212,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Розмір">-</param><article>A99949CRT</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2792366650" available="false">
     <url>https://polineo.in.ua/ua/p2792366650-rushniki-paperovi-skladka.html</url>
-    <price>2334.30</price>
+    <price>2572.75</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/6884115236_rushniki-paperovi-z-skladka.jpg</picture>
@@ -173276,7 +173276,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Розмір">-</param><article>P400</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2793233301" available="false">
     <url>https://polineo.in.ua/ua/p2793233301-rushniki-paperovi-eco.html</url>
-    <price>1656.60</price>
+    <price>1832.30</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/6885261967_rushniki-paperovi-eco.jpg</picture>
@@ -173345,7 +173345,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Розмір">-</param><article>P412</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2793233642" available="false">
     <url>https://polineo.in.ua/ua/p2793233642-rushniki-ruloni-eco.html</url>
-    <price>1398.07</price>
+    <price>1532.36</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/6885262828_rushniki-v-ruloni.jpg</picture>
@@ -173419,7 +173419,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>P155</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2793237318" available="false">
     <url>https://polineo.in.ua/ua/p2793237318-rushniki-ruloni-basic.html</url>
-    <price>1293.91</price>
+    <price>1423.17</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/6885268989_rushniki-v-ruloni.jpg</picture>
@@ -173500,7 +173500,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Розмір">-</param><article>P1411</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2793256441" available="false">
     <url>https://polineo.in.ua/ua/p2793256441-rushniki-ruloni-basic.html</url>
-    <price>1295.16</price>
+    <price>1423.17</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/6885277995_rushniki-v-ruloni.jpg</picture>
@@ -173580,7 +173580,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Розмір">-</param><article>P1422</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2793266400" available="false">
     <url>https://polineo.in.ua/ua/p2793266400-rushniki-ruloni-basic.html</url>
-    <price>1233.67</price>
+    <price>1357.91</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341985</categoryId>
     <picture>https://images.prom.ua/6885283830_rushniki-v-ruloni.jpg</picture>
@@ -183339,7 +183339,7 @@ W3- Протиральні матеріали у коробі з відбірк�
     <param name="Длина, см" unit="">35</param>
     <param name="Матеріал" unit="">Пластик АВС</param>
   <param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>UTP032</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2896230601" available="true">
+  <offer id="2896230601" available="false">
     <url>https://polineo.in.ua/ua/p2896230601-styazhka-skvidzh-dlya.html</url>
     <price>200.80</price>
     <currencyId>UAH</currencyId>
@@ -183392,7 +183392,7 @@ W3- Протиральні матеріали у коробі з відбірк�
 Довжина, см: 45</description>
     <param name="Тип">Скребок</param>
     <param name="Тип ручки">цілісна</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>PY528</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>PY528</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2900687814" available="true">
     <url>https://polineo.in.ua/ua/p2900687814-lodorub-150-100.html</url>
     <price>459.33</price>
@@ -185841,9 +185841,9 @@ T7 - Midsize Coreless System
 
 Корпус виготовлений із міцних металевих матеріалів, що забезпечують довговічність, зносостійкість і стійкість до впливу зовнішнього середовища. Регулятор простий у встановленні та зручний в експлуатації, що робить його практичним рішенням для щоденного використання вдома або на дачі.</description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>20824</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2929824139" available="false">
+  <offer id="2929824139" available="true">
     <url>https://polineo.in.ua/ua/p2929824139-kontejner-fresh-box.html</url>
-    <price>702.80</price>
+    <price>878.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>89102350</categoryId>
     <picture>https://images.prom.ua/7084499316_kontejner-fresh-box.jpg</picture>
@@ -185875,7 +185875,7 @@ T7 - Midsize Coreless System
     <sales_notes>мин. партия товара 6 шт.</sales_notes>
     <param name="Матеріал">Поліпропілен</param>
     <param name="Тип">Кришка</param>
-  <param name="Колір">Прозорий</param><param name="Розмір">-</param><article>5217</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Колір">Прозорий</param><param name="Розмір">-</param><article>5217</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2932019791" available="true">
     <url>https://polineo.in.ua/ua/p2932019791-grabli-plastikovi-kvadratnij.html</url>
     <price>234.69</price>
@@ -195817,9 +195817,9 @@ IBC-контейнер SCHÜTZ RECONTAINER 1000 л — це надійне та 
 
 </description>
   <param name="Колір">Блакитний</param><param name="Розмір">-</param><article>20183</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2991580315" available="false">
+  <offer id="2991580315" available="true">
     <url>https://polineo.in.ua/ua/p2991580315-rushniki-paperovi-skladka.html</url>
-    <price>1734.41</price>
+    <price>1913.88</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341982</categoryId>
     <picture>https://images.prom.ua/7242428171_rushniki-paperovi-z-skladka.jpg</picture>
@@ -195873,7 +195873,7 @@ IBC-контейнер SCHÜTZ RECONTAINER 1000 л — це надійне та 
 	Країна-виробник Україна
 </description>
     <param name="Колір">Білий</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>P410</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>P410</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2998356581" available="true">
     <url>https://polineo.in.ua/ua/p2998356581-rukoyatka-dlya-komplektu.html</url>
     <price>558.48</price>
@@ -202578,7 +202578,7 @@ Ecolabel - Європейське екологічне маркування Euro
     <vendorCode>Sano\ 55720</vendorCode>
     <description>Засіб для миття та дезінфекції унітазу Sano. Автоматично спрацьовує при кожному зливі води. Встановлюється в кутку зливного бачка унітазу. Для забезпечення максимального ефекту рекомендується перед початком використання засобу вимити унітаз. Чистить, надає блиск, має гігієнічні властивості. Поширює приємний запах. Забарвлює воду в синій колір. Запобігає виникненню накипу і іржі на стінках унітазу. Економічний у застосуванні. До 1500 зливів.</description>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Sano\ 55720</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="3125559467" available="true">
+  <offer id="3125559467" available="false">
     <url>https://polineo.in.ua/ua/p3125559467-kij-stalevij-pofarbovanij.html</url>
     <price>613.70</price>
     <currencyId>UAH</currencyId>
@@ -202592,7 +202592,7 @@ Ecolabel - Європейське екологічне маркування Euro
 
 Виробник: Турція</description>
     <param name="Тип ручки">телескопічна</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">150 см</param><article>FMS007</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">150 см</param><article>FMS007</article><stock_quantity>0</stock_quantity></offer>
   <offer id="3125560401" available="true">
     <url>https://polineo.in.ua/ua/p3125560401-sovok-schitkoyu-dovgij.html</url>
     <price>870.97</price>
@@ -204814,7 +204814,7 @@ Vialli S9B — компактний настінний дозатор для р�
 Тип туалетного паперу: промисловий рулон Джамбо з центральною витяжкою</description>
     <param name="Колір">Білий</param>
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>K9</article><stock_quantity>50</stock_quantity></offer>
-<offer id="3196615911" available="true">
+<offer id="3196615911" available="false">
     <url>https://polineo.in.ua/ua/p3196615911-osvizhuvach-reshitka-dlya.html</url>
     <price>110.44</price>
     <currencyId>UAH</currencyId>
@@ -204836,7 +204836,7 @@ Vialli S9B — компактний настінний дозатор для р�
 Вага: 42 г
 Країна-виробник:  Китай
 </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>VS-110F_Blue</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>VS-110F_Blue</article><stock_quantity>0</stock_quantity></offer>
   <offer id="3196616664" available="true">
     <url>https://polineo.in.ua/ua/p3196616664-osvizhuvach-reshitka-dlya.html</url>
     <price>110.44</price>
@@ -205297,7 +205297,7 @@ Vialli S9B — компактний настінний дозатор для р�
     <param name="Вид кошика">Універсальна</param>
     <param name="Тип встановлення">Підлогова</param>
   <param name="Розмір">-</param><article>Z423B</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="3241168900" available="true">
+  <offer id="3241168900" available="false">
     <url>https://polineo.in.ua/ua/p3241168900-teleskopichna-shvabra-dlya.html</url>
     <price>993.96</price>
     <currencyId>UAH</currencyId>
@@ -205343,7 +205343,7 @@ Vialli S9B — компактний настінний дозатор для р�
  </description>
     <param name="Тип ручки">телескопічна</param>
     <param name="Призначення">Для миття вікон</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">150  см</param><article>20655007</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">150  см</param><article>20655007</article><stock_quantity>0</stock_quantity></offer>
   <offer id="3254491211" available="true">
     <url>https://polineo.in.ua/ua/p3254491211-schitka-tualetna-plastikova.html</url>
     <price>271.08</price>
@@ -206392,7 +206392,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <stock_quantity>0</stock_quantity><article>POL-3292353655</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
-  <offer id="3292945839" available="true">
+  <offer id="3292945839" available="false">
     <url>https://polineo.in.ua/ua/p3292945839-komplekt-dlya-ochischennya.html</url>
     <price>1128.25</price>
     <currencyId>UAH</currencyId>
@@ -206517,7 +206517,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
  </description>
     <param name="Матеріал" unit="">Телескоп -пофарбована сталь , стяжка - пластик, щітка - пластик</param>
-  <stock_quantity>50</stock_quantity><article>POL-3292945839</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <stock_quantity>0</stock_quantity><article>POL-3292945839</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
   <offer id="3295651088" available="false">
