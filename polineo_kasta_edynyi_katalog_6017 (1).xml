@@ -13159,7 +13159,7 @@ pH - 8,4 ± 1
     <param name="Матеріал" unit="">Хлопок</param>
     <param name="Тип мопа" unit="">веревочный</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>1859</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="533722348" available="true">
+  <offer id="533722348" available="false">
     <url>https://polineo.in.ua/ua/p533722348-mop-dlya-suhogo.html</url>
     <price>538.40</price>
     <currencyId>UAH</currencyId>
@@ -13186,7 +13186,7 @@ pH - 8,4 ± 1
     <param name="Артикул" unit="">0141</param>
     <param name="Длина, см" unit="">40,60,80,100 см</param>
     <param name="Матеріал" unit="">Акрил</param>
-  <vendor>No Brand</vendor><param name="Розмір">40 см</param><article>0141</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">40 см</param><article>0141</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533722354" available="true">
     <url>https://polineo.in.ua/ua/p533722354-trimach-tualetnogo-paperu.html</url>
     <price>3234.14</price>
@@ -17499,7 +17499,7 @@ EAN код: 8020090027093
     <param name="Назначение" unit="">Отжимной механизм для ведра Т-6</param>
     <param name="Страна происхождения" unit="">Украина</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>ТО-6</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533723477" available="true">
+  <offer id="533723477" available="false">
     <url>https://polineo.in.ua/ua/p533723477-zasib-miyuchij-dlya.html</url>
     <price>1593.85</price>
     <currencyId>UAH</currencyId>
@@ -17513,7 +17513,7 @@ EAN код: 8020090027093
     <description>Засіб миючий на спиртовій основі, застосовується для мармурової підлоги, підлоги з плитки, керамічної крихти і т. п. має високу очисну здатність; забезпечує блиск; швидко випаровується; не залишає розлучень; не потребує змивання. ХАРАКТЕРИСТИКА Об'єм - 10 л Складу - 5-10%: ізопропіловий спирт &amp;lt;5%: органічні розчинники. Додаткові компоненти: стабілізатори, консерванти, барвники, ароматизатор. Не містить фосфору. Розведення використовують 0,5-2% розчин (50-200 мл засобу на 10 л води), в залежності від ступеня забруднення pH - 10 ± 1 Аромат - хвоя Країна-виробник - Італія</description>
     <param name="Особливість засобу">Органічне</param>
     <param name="Об`єм" unit="мл">10000</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>D.N.P.1000/M</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>D.N.P.1000/M</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533723482" available="false">
     <url>https://polineo.in.ua/ua/p533723482-skrebok-dlya-zgonu.html</url>
     <price>1877.48</price>
@@ -20479,7 +20479,7 @@ pH - 2,8 ± 1
     <param name="Тип дозатора" unit="">Кнопочный, наливной</param>
     <param name="Цвет / Покрытие" unit="">Хром (полированное)</param>
   <param name="Колір">Нержавіюча сталь</param><param name="Розмір">-</param><article>CJ-1008-I</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533723822" available="false">
+  <offer id="533723822" available="true">
     <url>https://polineo.in.ua/ua/p533723822-rukoyatka-alyuminiyeva-teleskopichna.html</url>
     <price>1938.98</price>
     <currencyId>UAH</currencyId>
@@ -20510,7 +20510,7 @@ pH - 2,8 ± 1
     <param name="Телескопическая штанга" unit="">Да</param>
     <param name="Матеріал" unit="">Алюминий</param>
     <param name="Страна происхождения" unit="">Турция</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TUS280</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TUS280</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533723830" available="true">
     <url>https://polineo.in.ua/ua/p533723830-mop-kishenyami-dlya.html</url>
     <price>965.10</price>
@@ -24563,7 +24563,7 @@ pH - 9,9 ± 1
     <param name="Призначення" unit="">сгонка для пола</param>
     <param name="Размер,см" unit="">45</param>
   <param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>MYK502</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533724247" available="false">
+  <offer id="533724247" available="true">
     <url>https://polineo.in.ua/ua/p533724247-rukoyatka-alyuminiyeva-teleskopichna.html</url>
     <price>4016.00</price>
     <currencyId>UAH</currencyId>
@@ -24591,7 +24591,7 @@ pH - 9,9 ± 1
     <param name="Телескопическая штанга" unit="">Да</param>
     <param name="Матеріал" unit="">Алюминий</param>
     <param name="Страна происхождения" unit="">Турция</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TUS282</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TUS282</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533724248" available="false">
     <url>https://polineo.in.ua/ua/p533724248-vidro-sinye-28l.html</url>
     <price>1946.51</price>
@@ -27832,7 +27832,7 @@ pH - 10,4 ± 1
     <param name="Тип">Скребок</param>
     <param name="Тип ручки">цілісна</param>
   <param name="Колір">Комбінований</param><param name="Розмір">75 см</param><article>MYE506</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="583394809" available="false">
+  <offer id="583394809" available="true">
     <url>https://polineo.in.ua/ua/p583394809-rukoyatka-alyuminiyeva-teleskopichna.html</url>
     <price>3250.45</price>
     <currencyId>UAH</currencyId>
@@ -27863,7 +27863,7 @@ pH - 10,4 ± 1
     <param name="Телескопическая штанга" unit="">Да</param>
     <param name="Матеріал" unit="">Алюминий</param>
     <param name="Страна происхождения" unit="">Турция</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TUS281</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TUS281</article><stock_quantity>50</stock_quantity></offer>
   <offer id="583434996" available="true">
     <url>https://polineo.in.ua/ua/p583434996-jrwb124-dispenser-tualetnogo.html</url>
     <price>214.61</price>
@@ -34578,7 +34578,7 @@ CHH20
  </description>
     <param name="Стан" unit="">Новое</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>1050</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="749031431" available="true">
+  <offer id="749031431" available="false">
     <url>https://polineo.in.ua/ua/p749031431-rukoyatka-dlya-podibnoyi.html</url>
     <price>3444.98</price>
     <currencyId>UAH</currencyId>
@@ -34598,7 +34598,7 @@ CHH20
 
  </description>
     <param name="Стан" unit="">Новое</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>1051</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>1051</article><stock_quantity>0</stock_quantity></offer>
   <offer id="749062077" available="false">
     <url>https://polineo.in.ua/ua/p749062077-ruchka-plastmasova-rizzyu.html</url>
     <price>894.82</price>
@@ -34813,7 +34813,7 @@ CHH20
     <param name="Матеріал насадки">Поліпропілен</param>
     <param name="Матеріал ручки" unit="">Полипропилен</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">40см</param><article>0887Y</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="749288160" available="true">
+  <offer id="749288160" available="false">
     <url>https://polineo.in.ua/ua/p749288160-osnova-dlya-podibnoyi.html</url>
     <price>3348.34</price>
     <currencyId>UAH</currencyId>
@@ -34840,7 +34840,7 @@ CHH20
     <param name="Артикул" unit="">0822</param>
     <param name="Длина, см" unit="">60</param>
     <param name="Матеріал" unit="">металлическая с пластиком</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">100см</param><article>0915</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">100см</param><article>0915</article><stock_quantity>0</stock_quantity></offer>
   <offer id="749293518" available="false">
     <url>https://polineo.in.ua/ua/p749293518-osnova-lamello-gumovimi.html</url>
     <price>3109.89</price>
@@ -61583,7 +61583,7 @@ Tовщина корпусу — 1,5 мм
   <param name="Розмір">-</param><article>M09A</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1254235039" available="true">
     <url>https://polineo.in.ua/ua/p1254235039-komplekt-shvabra-vidro.html</url>
-    <price>1497.22</price>
+    <price>1587.58</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341959</categoryId>
     <picture>https://images.prom.ua/905595359_komplekt-shvabra-.jpg</picture>
@@ -81162,7 +81162,7 @@ pH - 4
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>CW1645</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1553328536" available="true">
     <url>https://polineo.in.ua/ua/p1553328536-mop-zapaska-dlya.html</url>
-    <price>422.94</price>
+    <price>538.40</price>
     <currencyId>UAH</currencyId>
     <categoryId>21342015</categoryId>
     <picture>https://images.prom.ua/3573347318_mop-zapaska-dlya.jpg</picture>
@@ -182316,7 +182316,7 @@ W3- Протиральні матеріали у коробі з відбірк�
 </description>
     <param name="Призначення і результат">Захист</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>100131-001-000</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2881959762" available="false">
+  <offer id="2881959762" available="true">
     <url>https://polineo.in.ua/ua/p2881959762-schitka-dlya-mittya.html</url>
     <price>5271.00</price>
     <currencyId>UAH</currencyId>
@@ -182358,7 +182358,7 @@ W3- Протиральні матеріали у коробі з відбірк�
 Підходить для професійного та домашнього використання
 
 </description>
-  <param name="Колір">Комбінований</param><param name="Розмір">4,5 м</param><article>383506281</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">4,5 м</param><article>383506281</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2885124415" available="true">
     <url>https://polineo.in.ua/ua/p2885124415-lodorub-200-100.html</url>
     <price>559.73</price>
@@ -184776,7 +184776,7 @@ T7 - Midsize Coreless System
 	у коробці
 </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>SilkenA</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2906574679" available="false">
+  <offer id="2906574679" available="true">
     <url>https://polineo.in.ua/ua/p2906574679-teleskopichna-shvabra-dlya.html</url>
     <price>3639.50</price>
     <currencyId>UAH</currencyId>
@@ -184816,8 +184816,8 @@ T7 - Midsize Coreless System
 
 
 Чисті вікна швидко та без зайвих зусиль.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35 см</param><article>280246248516</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="2906584236" available="false">
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35 см</param><article>280246248516</article><stock_quantity>50</stock_quantity></offer>
+  <offer id="2906584236" available="true">
     <url>https://polineo.in.ua/ua/p2906584236-teleskopichna-shvabra-dlya.html</url>
     <price>3639.50</price>
     <currencyId>UAH</currencyId>
@@ -184857,8 +184857,8 @@ T7 - Midsize Coreless System
 
 
 Чисті вікна швидко та без зайвих зусиль.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>280247249517</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="2906595016" available="false">
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>280247249517</article><stock_quantity>50</stock_quantity></offer>
+  <offer id="2906595016" available="true">
     <url>https://polineo.in.ua/ua/p2906595016-teleskopichna-shvabra-dlya.html</url>
     <price>4643.50</price>
     <currencyId>UAH</currencyId>
@@ -184898,7 +184898,7 @@ T7 - Midsize Coreless System
 
 
 Чисті вікна швидко та без зайвих зусиль.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35 см</param><article>281246248516</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35 см</param><article>281246248516</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2912116848" available="true">
     <url>https://polineo.in.ua/ua/p2912116848-styazhka-skvidzh-dlya.html</url>
     <price>220.88</price>
@@ -185252,7 +185252,7 @@ T7 - Midsize Coreless System
     <param name="Призначення">Для ручного миття посуду</param>
     <param name="Тип засобу">Гель</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>25515040</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2919327825" available="false">
+  <offer id="2919327825" available="true">
     <url>https://polineo.in.ua/ua/p2919327825-schitka-dlya-mittya.html</url>
     <price>3514.00</price>
     <currencyId>UAH</currencyId>
@@ -185297,7 +185297,7 @@ T7 - Midsize Coreless System
 	Підходить для домашнього та професійного використання
 	
 </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">3 м</param><article>383507280</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">3 м</param><article>383507280</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2924582330" available="false">
     <url>https://polineo.in.ua/ua/p2924582330-mitla-berezova-gat.html</url>
     <price>65.26</price>
@@ -205387,7 +205387,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <stock_quantity>50</stock_quantity><vendor>No Brand</vendor><article>POL-3270106441</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
-  <offer id="3272836972" available="false">
+  <offer id="3272836972" available="true">
     <url>https://polineo.in.ua/ua/p3272836972-schitka-dlya-mittya.html</url>
     <price>5961.25</price>
     <currencyId>UAH</currencyId>
@@ -205427,7 +205427,7 @@ Vialli S9B — компактний настінний дозатор для р�
 Підходить для домашнього та професійного використання
 
 </description>
-  <stock_quantity>0</stock_quantity><vendor>No Brand</vendor><article>POL-3272836972</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <stock_quantity>50</stock_quantity><vendor>No Brand</vendor><article>POL-3272836972</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
   <offer id="3278030726" available="true">
@@ -206853,7 +206853,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <stock_quantity>0</stock_quantity><vendor>No Brand</vendor><article>POL-3297740920</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
-  <offer id="3300508745" available="false">
+  <offer id="3300508745" available="true">
     <url>https://polineo.in.ua/ua/p3300508745-schitka-dlya-pidmitannya.html</url>
     <price>514.55</price>
     <currencyId>UAH</currencyId>
@@ -206879,7 +206879,7 @@ Vialli S9B — компактний настінний дозатор для р�
 Жорсткість щетини: м'яка
 </description>
     <param name="Тип">Щітка</param>
-  <stock_quantity>0</stock_quantity><article>POL-3300508745</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <stock_quantity>50</stock_quantity><article>POL-3300508745</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
   <offer id="3301422811" available="true">
     <url>https://polineo.in.ua/ua/p3301422811-styazhka-dlya-zgonu.html</url>
     <price>740.45</price>
@@ -208018,6 +208018,110 @@ Vialli S9B — компактний настінний дозатор для р�
  </description>
     <param name="Матеріал" unit="">Телескоп -пофарбована сталь , стяжка - пластик, щітка - пластик</param>
   <stock_quantity>50</stock_quantity><article>POL-3312451782</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+
+
+  <offer id="3315511367" available="true">
+    <url>https://polineo.in.ua/ua/p3315511367-teleskopichna-alyuminiyeva-rukoyatka.html</url>
+    <price>4141.50</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>21341960</categoryId>
+    <picture>https://images.prom.ua/7983879110_teleskopichna-alyuminiyeva-rukoyatka.jpg</picture>
+    <picture>https://images.prom.ua/7983879131_teleskopichna-alyuminiyeva-rukoyatka.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Телескопічна алюмінієва рукоятка 6 м UCTEM (3 секції по 2 м) для миття вікон та очищення сонячних панелей  UTP056</name>
+    <vendor>Uctem</vendor>
+    <vendorCode>UTP056</vendorCode>
+    <description>Телескопічна алюмінієва штанга UCTEM 6 м — для миття вікон, фасадів та очищення сонячних панелей
+Телескопічна алюмінієва штанга UCTEM довжиною 6 метрів — практичне рішення для професійного клінінгу, миття вікон, очищення скляних фасадів та догляду за сонячними панелями.
+Завдяки конструкції з трьох секцій по 2 метри штанга забезпечує зручний доступ до високих і важкодоступних поверхонь. Регульована довжина дозволяє налаштовувати інструмент відповідно до висоти та особливостей виконуваної роботи.
+Міцна алюмінієва конструкція поєднує практичність і зручність використання. Спеціальні ребристі фіксатори забезпечують надійне з'єднання та фіксацію секцій.
+Основні переваги:
+
+
+Довжина 6 метрів — дозволяє діставатися до високих та важкодоступних поверхонь.
+
+
+3 секції по 2 метри — зручна телескопічна конструкція з регульованою довжиною.
+
+
+Алюмінієва конструкція — легкий та міцний матеріал для регулярного використання.
+
+
+Ребристі фіксатори секцій — зручне регулювання та надійна фіксація.
+
+
+Різьбове кріплення — можливість встановлення сумісних робочих насадок.
+
+
+Універсальне застосування — підходить для різних видів прибиральних і мийних робіт.
+
+
+Сфера застосування:
+
+
+Миття вікон та скляних поверхонь.
+
+
+Очищення вітрин і фасадів будівель.
+
+
+Миття високих та важкодоступних поверхонь.
+
+
+Очищення сонячних панелей від пилу та забруднень.
+
+
+Догляд за сонячними електростанціями.
+
+
+Використання зі щітками для миття та стяжками для згону води.
+
+
+Професійний клінінг та господарські роботи.
+
+
+Технічні характеристики:
+
+
+Бренд: UCTEM.
+
+
+Артикул: UTP056.
+
+
+Тип: телескопічна алюмінієва штанга.
+
+
+Загальна довжина: 6 м.
+
+
+Кількість секцій: 3.
+
+
+Довжина однієї секції: 2 м.
+
+
+Матеріал: алюміній.
+
+
+Фіксатори: ребристі пластикові.
+
+
+Тип кріплення насадок: різьбове.
+
+
+Для професійного та побутового використання
+Телескопічна штанга UCTEM стане практичним інструментом для клінінгових компаній, сервісних організацій, підприємств, власників сонячних електростанцій та приватного використання.
+Завдяки довжині 6 метрів і можливості встановлення сумісних насадок можна виконувати різноманітні роботи з очищення поверхонь без необхідності використовувати звичайні короткі ручки.
+UCTEM 6 м — універсальна телескопічна штанга для миття вікон, очищення фасадів та сонячних панелей!</description>
+    <param name="Артикул" unit="">TUS282</param>
+    <param name="Количество в упаковке, шт" unit="">6</param>
+    <param name="Длина, см" unit="">600</param>
+    <param name="Телескопическая штанга" unit="">Да</param>
+    <param name="Матеріал" unit="">Алюминий</param>
+    <param name="Страна происхождения" unit="">Турция</param>
+  <stock_quantity>50</stock_quantity><article>POL-3315511367</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
   </offers>
