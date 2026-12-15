@@ -33013,7 +33013,7 @@ T-подібний змив. Нова конструкція змиву дозв
     <param name="Матеріал корпусу біотуалету">Метал</param>
     <param name="Колір">Сірий</param>
   <param name="Розмір">-</param><article>CHH-512</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="707611759" available="true">
+  <offer id="707611759" available="false">
     <url>https://polineo.in.ua/ua/p707611759-komplekt-dlya-kempingu.html</url>
     <price>8667.03</price>
     <currencyId>UAH</currencyId>
@@ -33054,7 +33054,7 @@ T-подібний змив. Нова конструкція змиву дозв
     <param name="Гарантійний термін" unit="міс">12</param>
     <param name="Стан">Новий</param>
     <param name="Колір">Сірий</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>1020T+CHH7701</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>1020T+CHH7701</article><stock_quantity>0</stock_quantity></offer>
   <offer id="707621813" available="true">
     <url>https://polineo.in.ua/ua/p707621813-bak-dlya-vodi.html</url>
     <price>3559.18</price>
@@ -52783,7 +52783,7 @@ FROSCH видаляє природним способом відкладення
     <vendorCode>Bref</vendorCode>
     <description>Засіб для чищення унітазу Bref Сила-Актив 4 в 1 формула: гігієна, захист від накипу, свіжість і піна. Тверді туалетні блоки Bref Сила-Актив - незвичайні за своїм дизайном і унікальні по своїй дії. Під час змивання Bref Сила-Актив утворює активну піну, яка ефективно очищає поверхню унітазу і попереджає утворення вапняного нальоту. Крім потужної формули, продукт надає приємний аромат і свіжість Вашої туалетній кімнаті. 2 + 1 безкоштовно! Вигідно!</description>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="927785815" available="true">
+  <offer id="927785815" available="false">
     <url>https://polineo.in.ua/ua/p927785815-blok-tualetnij-bref.html</url>
     <price>309.99</price>
     <currencyId>UAH</currencyId>
@@ -52795,8 +52795,8 @@ FROSCH видаляє природним способом відкладення
     <vendor>Bref</vendor>
     <vendorCode>Bref</vendorCode>
     <description>Засіб видаляє забруднення й запобігає появі вапняного нальоту, іржі, сечового каменю.  Туалетний блок з антибактеріальним ефектом знищує мікроби та нейтралізує неприємні запахи.</description>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="927788751" available="true">
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>0</stock_quantity></offer>
+  <offer id="927788751" available="false">
     <url>https://polineo.in.ua/ua/p927788751-blok-tualetnij-bref.html</url>
     <price>135.54</price>
     <currencyId>UAH</currencyId>
@@ -52809,7 +52809,7 @@ FROSCH видаляє природним способом відкладення
     <vendorCode>Bref</vendorCode>
     <description>Засіб видаляє забруднення й запобігає появі вапняного нальоту, іржі, сечового каменю.  Туалетний блок з антибактеріальним ефектом знищує мікроби та нейтралізує неприємні запахи.</description>
     <param name="Колір">Білий</param>
-  <param name="Розмір">-</param><article>Bref</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>Bref</article><stock_quantity>0</stock_quantity></offer>
   <offer id="927793355" available="true">
     <url>https://polineo.in.ua/ua/p927793355-tualetni-bloki-dlya.html</url>
     <price>309.99</price>
@@ -52851,7 +52851,7 @@ FROSCH видаляє природним способом відкладення
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>50</stock_quantity></offer>
   <offer id="927819537" available="true">
     <url>https://polineo.in.ua/ua/p927819537-tualetni-bloki-dlya.html</url>
-    <price>135.54</price>
+    <price>237.20</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341991</categoryId>
     <picture>https://images.prom.ua/1674154001_tualetni-bloki-dlya.jpg</picture>
@@ -52862,7 +52862,7 @@ FROSCH видаляє природним способом відкладення
     <vendorCode>Bref</vendorCode>
     <description>Засіб для чищення унітазу Bref Сила-Актив 4 в 1 формула: гігієна, захист від накипу, свіжість і піна. Тверді туалетні блоки Bref Сила-Актив - незвичайні за своїм дизайном і унікальні по своїй дії. Під час змивання Bref Сила-Актив утворює активну піну, яка ефективно очищає поверхню унітазу і попереджає утворення вапняного нальоту. Крім потужної формули, продукт надає приємний аромат і свіжість Вашої туалетній кімнаті.</description>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="927824756" available="true">
+  <offer id="927824756" available="false">
     <url>https://polineo.in.ua/ua/p927824756-tualetni-bloki-dlya.html</url>
     <price>229.67</price>
     <currencyId>UAH</currencyId>
@@ -52875,10 +52875,10 @@ FROSCH видаляє природним способом відкладення
     <vendorCode>Bref</vendorCode>
     <description>Bref Purple Aktiv підтримує чистоту і свіжість Вашого туалету. При змиванні вода потрапляє в корзину Purple Aktiv, де насичується активними інгредієнтами, і випливає з кошика, омиваючи поверхню унітазу. Доказ ефективності - фіолетова вода у Вашому унітазі, яка відповідає за чистоту і свіжість навіть між змивання!</description>
     <param name="Колір">Фіолетовий</param>
-  <param name="Розмір">-</param><article>Bref</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="927828472" available="true">
+  <param name="Розмір">-</param><article>Bref</article><stock_quantity>0</stock_quantity></offer>
+  <offer id="927828472" available="false">
     <url>https://polineo.in.ua/ua/p927828472-tualetni-bloki-dlya.html</url>
-    <price>229.67</price>
+    <price>294.93</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341991</categoryId>
     <picture>https://images.prom.ua/1674194748_tualetni-bloki-dlya.jpg</picture>
@@ -52888,8 +52888,8 @@ FROSCH видаляє природним способом відкладення
     <vendor>Bref</vendor>
     <vendorCode>Bref</vendorCode>
     <description>Засіб Bref Зміна аромату Дуопак підвісний туалетний блок підтримує гігієнічну чистоту та запобігає утворенню вапняного нальоту.  Унікальна технологія Aqua Aktiv дає змогу насолодитися двома приємними ароматами, одним — коли блок сухий, а другим — після змивання.</description>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="927872274" available="true">
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>0</stock_quantity></offer>
+  <offer id="927872274" available="false">
     <url>https://polineo.in.ua/ua/p927872274-tualetni-bloki-dlya.html</url>
     <price>135.54</price>
     <currencyId>UAH</currencyId>
@@ -52901,8 +52901,8 @@ FROSCH видаляє природним способом відкладення
     <vendor>Bref</vendor>
     <vendorCode>Bref</vendorCode>
     <description>Засіб для чищення унітазу Bref Сила-Актив 4 в 1 формула: гігієна, захист від накипу, свіжість і піна. Тверді туалетні блоки Bref Сила-Актив - незвичайні за своїм дизайном і унікальні по своїй дії. Під час змивання Bref Сила-Актив утворює активну піну, яка ефективно очищає поверхню унітазу і попереджає утворення вапняного нальоту. Крім потужної формули, продукт надає приємний аромат і свіжість Вашої туалетній кімнаті.</description>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="927881225" available="true">
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>0</stock_quantity></offer>
+  <offer id="927881225" available="false">
     <url>https://polineo.in.ua/ua/p927881225-chistyachi-kubiki-dlya.html</url>
     <price>256.02</price>
     <currencyId>UAH</currencyId>
@@ -52915,7 +52915,7 @@ FROSCH видаляє природним способом відкладення
     <vendorCode>Bref</vendorCode>
     <description>Очищаючі кубики у зливний бачок унітазу Bref Duo-Cubes - засіб для чищення туалету, який дозволяє досягти гігієнічної чистоти туалету після кожного змивання без використання кошики. Формула 2 в 1: активна чистота і ефект синьої води. Потрібно лише покласти кубик в зливний бачок, і Ви отримаєте чистоту і захист від вапняного нальоту Вашого туалету. А також - приємний блакитний колір води при змиванні.</description>
     <param name="Вага" unit="г">100</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Bref</article><stock_quantity>0</stock_quantity></offer>
   <offer id="927901537" available="true">
     <url>https://polineo.in.ua/ua/p927901537-tualetni-bloki-dlya.html</url>
     <price>502.00</price>
