@@ -154043,7 +154043,7 @@ CHH-7704. Портативний (автономний) мобільний ст�
 Країна-виробник: Італія</description>
     <param name="Матеріал">Пластик</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>13759</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="2011456723" available="true">
+  <offer id="2011456723" available="false">
     <url>https://polineo.in.ua/ua/p2011456723-plyashka-pulverizatorom-13758.html</url>
     <price>204.57</price>
     <currencyId>UAH</currencyId>
@@ -154069,7 +154069,7 @@ CHH-7704. Портативний (автономний) мобільний ст�
 Країна-виробник: Італія</description>
     <param name="Матеріал">Пластик</param>
     <param name="Колір">Червоний</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>13758</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>13758</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2011457054" available="false">
     <url>https://polineo.in.ua/ua/p2011457054-plyashka-pulverizatorom-13757.html</url>
     <price>204.57</price>
