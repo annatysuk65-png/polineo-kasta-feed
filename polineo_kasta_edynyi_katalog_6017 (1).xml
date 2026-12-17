@@ -24563,7 +24563,7 @@ pH - 9,9 ± 1
     <param name="Призначення" unit="">сгонка для пола</param>
     <param name="Размер,см" unit="">45</param>
   <param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>MYK502</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533724247" available="true">
+  <offer id="533724247" available="false">
     <url>https://polineo.in.ua/ua/p533724247-rukoyatka-alyuminiyeva-teleskopichna.html</url>
     <price>4016.00</price>
     <currencyId>UAH</currencyId>
@@ -24591,7 +24591,7 @@ pH - 9,9 ± 1
     <param name="Телескопическая штанга" unit="">Да</param>
     <param name="Матеріал" unit="">Алюминий</param>
     <param name="Страна происхождения" unit="">Турция</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TUS282</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>TUS282</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533724248" available="false">
     <url>https://polineo.in.ua/ua/p533724248-vidro-sinye-28l.html</url>
     <price>1946.51</price>
@@ -27759,7 +27759,7 @@ pH - 10,4 ± 1
   <param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>MYE508</article><stock_quantity>50</stock_quantity></offer>
   <offer id="583390459" available="true">
     <url>https://polineo.in.ua/ua/p583390459-styazhka-skvidzh-dlya.html</url>
-    <price>496.98</price>
+    <price>577.30</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341966</categoryId>
     <picture>https://images.prom.ua/905713713_styazhka-skvidzh-dlya.jpg</picture>
@@ -206855,7 +206855,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
   <offer id="3300508745" available="true">
     <url>https://polineo.in.ua/ua/p3300508745-schitka-dlya-pidmitannya.html</url>
-    <price>514.55</price>
+    <price>665.15</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341957</categoryId>
     <picture>https://images.prom.ua/788581266_schitka-dlya-pidmitannya.jpg</picture>
