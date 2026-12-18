@@ -57561,7 +57561,7 @@ JAH - японський бренд. Квадратне сміттєве від�
  
  </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">40 см</param><article>400361</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1119516158" available="true">
+  <offer id="1119516158" available="false">
     <url>https://polineo.in.ua/ua/p1119516158-schitka-dlya-pidlogi.html</url>
     <price>504.51</price>
     <currencyId>UAH</currencyId>
@@ -57589,7 +57589,7 @@ JAH - японський бренд. Квадратне сміттєве від�
  
  
  </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">60 см</param><article>600151</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">60 см</param><article>600151</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1119517821" available="true">
     <url>https://polineo.in.ua/ua/p1119517821-schitka-dlya-pidlogi.html</url>
     <price>699.04</price>
@@ -58500,7 +58500,7 @@ R67 Пара можуть викликати сонливість і запам�
     <param name="Тип сміттєвого відра">З педаллю</param>
     <param name="Колір">Білий</param>
   <param name="Розмір">-</param><article>4565</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1171627954" available="true">
+  <offer id="1171627954" available="false">
     <url>https://polineo.in.ua/ua/p1171627954-vidro-dlya-smittya.html</url>
     <price>1465.84</price>
     <currencyId>UAH</currencyId>
@@ -58536,7 +58536,7 @@ R67 Пара можуть викликати сонливість і запам�
     <param name="Тип сміттєвого відра">З педаллю</param>
     <param name="Форма">Кругла</param>
     <param name="Колір">Сірий</param>
-  <param name="Розмір">-</param><article>4567</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>4567</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1171627955" available="false">
     <url>https://polineo.in.ua/ua/p1171627955-vidro-dlya-smittya.html</url>
     <price>1465.84</price>
@@ -80926,7 +80926,7 @@ pH - 4
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>К0266</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1546435627" available="true">
     <url>https://polineo.in.ua/ua/p1546435627-lopata-snig-plastik.html</url>
-    <price>379.01</price>
+    <price>407.88</price>
     <currencyId>UAH</currencyId>
     <categoryId>103725104</categoryId>
     <picture>https://images.prom.ua/7049483175_lopata-snig-plastik.jpg</picture>
