@@ -4777,9 +4777,9 @@ Airwick апарат +
     <param name="Матеріал">Пластик</param>
     <param name="Колір">Зелений</param>
   <param name="Розмір">-</param><article>5320</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533720758" available="true">
+  <offer id="533720758" available="false">
     <url>https://polineo.in.ua/ua/p533720758-tualetnij-papir-dzhambo.html</url>
-    <price>1132.01</price>
+    <price>1244.96</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/788569735_tualetnij-papir-dzhambo.jpg</picture>
@@ -4814,7 +4814,7 @@ Airwick апарат +
     <param name="Перфорація">Так</param>
     <param name="Тиснення">Так</param>
     <param name="Колір">Білий</param>
-  <param name="Розмір">120 м</param><article>203010</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">120 м</param><article>203010</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533720761" available="true">
     <url>https://polineo.in.ua/ua/p533720761-vizok-dlya-pribirannya.html</url>
     <price>4746.41</price>
@@ -5464,9 +5464,9 @@ pH - 10,5 ± 1
     <param name="Тип дозатора" unit="">Кнопочный, наливной</param>
     <param name="Цвет / Покрытие" unit="">Прозрачный</param>
   <param name="Колір">Прозорий</param><param name="Розмір">-</param><article>562T</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="533720797" available="true">
+  <offer id="533720797" available="false">
     <url>https://polineo.in.ua/ua/p533720797-tualetnij-papir-ruloni.html</url>
-    <price>945.02</price>
+    <price>1037.89</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/788570454_tualetnij-papir-u.jpg</picture>
@@ -5501,7 +5501,7 @@ pH - 10,5 ± 1
     <param name="Матеріал основи">Макулатура</param>
     <param name="Перфорація">Так</param>
     <param name="Кількість в упаковці" unit="шт.">12</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">135 м</param><article>B 101</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">135 м</param><article>B 101</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533720799" available="false">
     <url>https://polineo.in.ua/ua/p533720799-shkrebok-dlya-zgonu.html</url>
     <price>986.43</price>
@@ -5641,7 +5641,7 @@ pH - 10,5 ± 1
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>544MA</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533720808" available="false">
     <url>https://polineo.in.ua/ua/p533720808-servetki-stolovi-sharovi.html</url>
-    <price>33.89</price>
+    <price>36.40</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2951842692_servetki-stolovi-2-sharovi.jpg</picture>
@@ -6321,9 +6321,9 @@ pH - 10,5 ± 1
     <param name="Тип дозатора" unit="">Кнопочный, наливной</param>
     <param name="Цвет / Покрытие" unit="">Матовый</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>F.5-CM</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533720845" available="false">
+  <offer id="533720845" available="true">
     <url>https://polineo.in.ua/ua/p533720845-servetki-sharovi-500sht.html</url>
-    <price>166.16</price>
+    <price>17.57</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2951814521_servetki-1-sharovi-500sht.jpg</picture>
@@ -6351,7 +6351,7 @@ pH - 10,5 ± 1
  </description>
     <param name="Матеріал серветки">Целюлоза</param>
     <param name="Колір">Білий</param>
-  <param name="Розмір">-</param><article>С501</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Розмір">-</param><article>С501</article><stock_quantity>50</stock_quantity></offer>
   <offer id="533720852" available="true">
     <url>https://polineo.in.ua/ua/p533720852-dozator-mila-pini.html</url>
     <price>592.36</price>
@@ -26780,7 +26780,7 @@ pH - 12,1 ± 1
   <vendor>No Brand</vendor><param name="Розмір">50 см</param><article>0543</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533724468" available="false">
     <url>https://polineo.in.ua/ua/p533724468-servetki-sharovi-400sht.html</url>
-    <price>205.82</price>
+    <price>225.90</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/788571580_servetki-2-sharovi-400sht.jpg</picture>
@@ -38368,7 +38368,7 @@ CHH20
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>S4B</article><stock_quantity>50</stock_quantity></offer>
   <offer id="836631970" available="true">
     <url>https://polineo.in.ua/ua/p836631970-c2000-servetki-stolovi.html</url>
-    <price>321.28</price>
+    <price>352.66</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/1461145953_c2000-servetki-stolovi.jpg</picture>
@@ -49928,7 +49928,7 @@ pH - 9
   <param name="Колір">Комбінований</param><param name="Розмір">20см</param><article>Kleenex</article><stock_quantity>0</stock_quantity></offer>
   <offer id="908971026" available="true">
     <url>https://polineo.in.ua/ua/p908971026-servetki-stolovi-sht.html</url>
-    <price>22.59</price>
+    <price>25.10</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2951829207_servetki-stolovi-50.jpg</picture>
@@ -52355,9 +52355,9 @@ Persil Expert має найкращу формулу у своїй історі�
     <param name="Вага" unit="г">8100</param>
     <param name="Тип">Порошок</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>PersilJ</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="924817162" available="true">
+  <offer id="924817162" available="false">
     <url>https://polineo.in.ua/ua/p924817162-tualetnij-papir-dzhambo.html</url>
-    <price>943.76</price>
+    <price>1036.63</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/788570454_tualetnij-papir-dzhambo.jpg</picture>
@@ -52388,7 +52388,7 @@ Persil Expert має найкращу формулу у своїй історі�
 Країна-виробник - Україна
 
  </description>
-  <param name="Колір">Комбінований</param><param name="Розмір">96 м</param><article>203020</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">96 м</param><article>203020</article><stock_quantity>0</stock_quantity></offer>
   <offer id="924897188" available="true">
     <url>https://polineo.in.ua/ua/p924897188-zasib-fairy-chajne.html</url>
     <price>140.56</price>
@@ -69241,9 +69241,9 @@ pH - 7,8±1
 Країна-виробник - Італія
 </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>6088</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1361485112" available="true">
+  <offer id="1361485112" available="false">
     <url>https://polineo.in.ua/ua/p1361485112-tualetnij-papir-ruloni.html</url>
-    <price>794.42</price>
+    <price>873.48</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/6567372366_tualetnij-papir-v.jpg</picture>
@@ -69272,10 +69272,10 @@ pH - 7,8±1
 Відпускна одиниця - пакунок
 Країна-виробник - Україна
 </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>203021</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>203021</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1361487842" available="false">
     <url>https://polineo.in.ua/ua/p1361487842-tualetnij-papir-ruloni.html</url>
-    <price>859.68</price>
+    <price>873.48</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/2944991160_tualetnij-papir-v.jpg</picture>
@@ -69305,9 +69305,9 @@ pH - 7,8±1
 Країна-виробник - Україна
 </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>203022</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1361496585" available="true">
+  <offer id="1361496585" available="false">
     <url>https://polineo.in.ua/ua/p1361496585-tualetnij-papir-ruloni.html</url>
-    <price>1071.77</price>
+    <price>1178.45</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/2945007150_tualetnij-papir-v.jpg</picture>
@@ -69335,10 +69335,10 @@ pH - 7,8±1
 Країна-виробник - Україна
 
  </description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>203030</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>203030</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1361515569" available="false">
     <url>https://polineo.in.ua/ua/p1361515569-tualetnij-papir-ruloni.html</url>
-    <price>721.63</price>
+    <price>804.46</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/2945007150_tualetnij-papir-v.jpg</picture>
@@ -69372,7 +69372,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>B105</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1361530556" available="false">
     <url>https://polineo.in.ua/ua/p1361530556-tualetnij-papir-ruloni.html</url>
-    <price>898.58</price>
+    <price>988.94</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/2945007150_tualetnij-papir-v.jpg</picture>
@@ -69402,7 +69402,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>B202</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1361549207" available="true">
     <url>https://polineo.in.ua/ua/p1361549207-tualetnij-papir-ruloni.html</url>
-    <price>642.56</price>
+    <price>705.31</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/2945130932_tualetnij-papir-v.jpg</picture>
@@ -69433,7 +69433,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>B902</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1361555536" available="false">
     <url>https://polineo.in.ua/ua/p1361555536-tualetnij-papir-ruloni.html</url>
-    <price>1222.37</price>
+    <price>931.21</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/2945158851_tualetnij-papir-v.jpg</picture>
@@ -69462,9 +69462,9 @@ pH - 7,8±1
 </description>
     <param name="Колір">Білий</param>
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>B917</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1361559515" available="true">
+  <offer id="1361559515" available="false">
     <url>https://polineo.in.ua/ua/p1361559515-tualetnij-papir-ruloni.html</url>
-    <price>530.87</price>
+    <price>582.32</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/2945178710_tualetnij-papir-v.jpg</picture>
@@ -69492,10 +69492,10 @@ pH - 7,8±1
 Країна-виробник - Україна
 </description>
     <param name="Колір">Білий</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>B923</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1361563582" available="true">
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>B923</article><stock_quantity>0</stock_quantity></offer>
+  <offer id="1361563582" available="false">
     <url>https://polineo.in.ua/ua/p1361563582-tualetnij-papir-ruloni.html</url>
-    <price>1039.14</price>
+    <price>1142.05</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/2945204380_tualetnij-papir-v.jpg</picture>
@@ -69523,7 +69523,7 @@ pH - 7,8±1
 Кількість шарів / граматура - 2/ 16 г/м²
 </description>
     <param name="Колір">Білий</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>B945</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>B945</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1361565900" available="true">
     <url>https://polineo.in.ua/ua/p1361565900-tualetnij-papir-pachtsi.html</url>
     <price>1995.45</price>
@@ -70064,7 +70064,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Розмір">23Х25см</param><article>165000</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1362570273" available="false">
     <url>https://polineo.in.ua/ua/p1362570273-servetki-stolovi-24h25sm.html</url>
-    <price>150.60</price>
+    <price>163.15</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2948498815_servetki-stolovi-24h25sm.jpg</picture>
@@ -70088,7 +70088,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">24Х25см</param><article>C104</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1362585217" available="false">
     <url>https://polineo.in.ua/ua/p1362585217-servetki-stolovi-fasto.html</url>
-    <price>1302.69</price>
+    <price>1434.47</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2948543358_servetki-stolovi-fasto.jpg</picture>
@@ -70114,7 +70114,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>C190</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1362596777" available="true">
     <url>https://polineo.in.ua/ua/p1362596777-servetki-stolovi-fasto.html</url>
-    <price>1700.53</price>
+    <price>1867.44</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2948563228_servetki-stolovi-fasto.jpg</picture>
@@ -70218,7 +70218,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">45см</param><article>8262</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1363277435" available="false">
     <url>https://polineo.in.ua/ua/p1363277435-servetki-stolovi-fasto.html</url>
-    <price>1426.94</price>
+    <price>1567.50</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2948543358_servetki-stolovi-fasto.jpg</picture>
@@ -70246,7 +70246,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>C230</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1363279406" available="false">
     <url>https://polineo.in.ua/ua/p1363279406-servetki-stolovi-fasto.html</url>
-    <price>1223.63</price>
+    <price>1345.36</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2948543358_servetki-stolovi-fasto.jpg</picture>
@@ -70272,7 +70272,7 @@ pH - 7,8±1
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>C250</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1363285917" available="false">
     <url>https://polineo.in.ua/ua/p1363285917-servetki-stolovi.html</url>
-    <price>545.93</price>
+    <price>599.89</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/2951802495_servetki-stolovi.jpg</picture>
@@ -138158,7 +138158,7 @@ Campi Blue з морським ароматом — це концентрат д
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>12910</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1724267985" available="true">
     <url>https://polineo.in.ua/ua/p1724267985-servetki-stolovi-24h25.html</url>
-    <price>82.83</price>
+    <price>91.62</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341984</categoryId>
     <picture>https://images.prom.ua/4127152494_servetki-stolovi-24h25.jpg</picture>
@@ -139984,9 +139984,9 @@ V-складка
 Країна-виробник
 Україна</description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>B305</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1781109819" available="true">
+  <offer id="1781109819" available="false">
     <url>https://polineo.in.ua/ua/p1781109819-tualetnij-papir-ruloni.html</url>
-    <price>775.59</price>
+    <price>853.40</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/4307149869_tualetnij-papir-u.jpg</picture>
@@ -140052,10 +140052,10 @@ Edge embosing (поворотне тиснення)/ є
 
 Країна-виробник
 Україна</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>203000</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>203000</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1781112418" available="false">
     <url>https://polineo.in.ua/ua/p1781112418-tualetnij-papir-ruloni.html</url>
-    <price>1408.11</price>
+    <price>1549.93</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/4307161492_tualetnij-papir-u.jpg</picture>
@@ -140124,7 +140124,7 @@ Edge embossing/ є
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>203029</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1781120844" available="false">
     <url>https://polineo.in.ua/ua/p1781120844-tualetnij-papir-ruloni.html</url>
-    <price>1045.42</price>
+    <price>1149.58</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/4307183458_tualetnij-papir-u.jpg</picture>
@@ -143070,7 +143070,7 @@ Ecolabel - Європейське екологічне маркування Euro
   <param name="Розмір">-</param><article>A91001</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1839998929" available="false">
     <url>https://polineo.in.ua/ua/p1839998929-tualetnij-papir-ruloni.html</url>
-    <price>495.73</price>
+    <price>542.16</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/4502808708_tualetnij-papir-u.jpg</picture>
@@ -148619,7 +148619,7 @@ W1 — протиркові матеріали в рулонах для підл
   <vendor>No Brand</vendor><param name="Розмір">40 см</param><article>0000A410B</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1904966911" available="false">
     <url>https://polineo.in.ua/ua/p1904966911-tualetnij-papir-ruloni.html</url>
-    <price>784.38</price>
+    <price>860.93</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/4726167139_tualetnij-papir-u.jpg</picture>
@@ -148675,7 +148675,7 @@ W1 — протиркові матеріали в рулонах для підл
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>B201L</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1904971725" available="false">
     <url>https://polineo.in.ua/ua/p1904971725-tualetnij-papir-ruloni.html</url>
-    <price>794.42</price>
+    <price>873.48</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/4726182520_tualetnij-papir-u.jpg</picture>
@@ -148731,7 +148731,7 @@ W1 — протиркові матеріали в рулонах для підл
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>B201M</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1904971849" available="false">
     <url>https://polineo.in.ua/ua/p1904971849-tualetnij-papir-ruloni.html</url>
-    <price>942.51</price>
+    <price>1036.63</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341983</categoryId>
     <picture>https://images.prom.ua/4726195950_tualetnij-papir-u.jpg</picture>
