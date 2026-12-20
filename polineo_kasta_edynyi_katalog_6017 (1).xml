@@ -15806,7 +15806,7 @@ pH - 8,2±1
 Країна-виробник - Італія</description>
     <param name="Тип ворсу">Середньої жорсткості</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">60см</param><article>5501</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="533723106" available="true">
+  <offer id="533723106" available="false">
     <url>https://polineo.in.ua/ua/p533723106-zasib-dlya-vidalennya.html</url>
     <price>331.32</price>
     <currencyId>UAH</currencyId>
@@ -15835,7 +15835,7 @@ pH - 8,2±1
  </description>
     <param name="Особливість засобу">Органічне</param>
     <param name="Тип засобу">Рідина</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>BATHROOM SPEED</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>BATHROOM SPEED</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533723107" available="true">
     <url>https://polineo.in.ua/ua/p533723107-rsr517-styazhka-metaleva.html</url>
     <price>784.38</price>
