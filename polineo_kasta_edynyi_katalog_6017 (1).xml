@@ -33105,7 +33105,7 @@ T-подібний змив. Нова конструкція змиву дозв
     <param name="Матеріал корпусу біотуалету">Метал</param>
     <param name="Колір">Сірий</param>
   <param name="Розмір">-</param><article>CHH-562</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="710767363" available="true">
+  <offer id="710767363" available="false">
     <url>https://polineo.in.ua/ua/p710767363-tualetnij-kachenya-zasib.html</url>
     <price>189.51</price>
     <currencyId>UAH</currencyId>
@@ -33120,7 +33120,7 @@ T-подібний змив. Нова конструкція змиву дозв
     <description>ТУАЛЕТНИЙ КАЧЕНЯ  д/туалетного. 500мл</description>
     <param name="Основне призначення засобу">Для туалета</param>
     <param name="Об`єм" unit="мл">500</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>ТУАЛЕТНЫЙ УТЕНОК</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>ТУАЛЕТНЫЙ УТЕНОК</article><stock_quantity>0</stock_quantity></offer>
   <offer id="714497650" available="true">
     <url>https://polineo.in.ua/ua/p714497650-poroshok-ochisnij-scheuer.html</url>
     <price>287.40</price>
@@ -53164,7 +53164,7 @@ FROSCH видаляє природним способом відкладення
     <vendorCode>Cillit BangA</vendorCode>
     <description>Потужна формула Cillit Bang усуває найстійкіші забруднення, навіть в'їдливий вапняний наліт і іржу. Підходить для будь-яких унітазів, за винятком унітазів з нержавіючої сталі.</description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Cillit BangA</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="935168706" available="true">
+  <offer id="935168706" available="false">
     <url>https://polineo.in.ua/ua/p935168706-zasib-dlya-unitazu.html</url>
     <price>184.49</price>
     <currencyId>UAH</currencyId>
@@ -53175,8 +53175,8 @@ FROSCH видаляє природним способом відкладення
     <name>Засіб для унітазу Туалетний каченя Цитрусовий для чищення 500мл</name>
     <vendorCode>Туалетный утенок</vendorCode>
     <description>Засіб для миття унітазів 5 в 1. Вбиває 99,9% мікробів, максимальне очищення. Видаляє наліт і іржу, усуває неприємні запахи. Дезінфікуючий ефект, свіжий аромат, легко потрапляє під ободок. Економічний. Завдяки унікальній формі горлечка Туалетний каченя краще потрапляє у важкодоступні місця скупчення бактерій під обідком унітазу. Спеціальна конструкція ковпачка не дозволяє дітям відкривати упаковку.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный утенок</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="935924341" available="true">
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный утенок</article><stock_quantity>0</stock_quantity></offer>
+  <offer id="935924341" available="false">
     <url>https://polineo.in.ua/ua/p935924341-zasib-chistyachij-tualetnij.html</url>
     <price>232.18</price>
     <currencyId>UAH</currencyId>
@@ -53187,8 +53187,8 @@ FROSCH видаляє природним способом відкладення
     <name>Засіб чистячий Туалетний каченя 5в1 Квітковий вихор 900 мл</name>
     <vendorCode>Туалетный утенокA</vendorCode>
     <description>Засіб для унітазів Туалетний Каченя дезінфікує унітаз, вбиваючи 99,9% відомих бактерій і мікробів. Унікальна форма шийки дозволяє очищати важкодоступні забруднення під обідком унітазу, роблячи його повністю чистим і даруючи йому стійкий свіжий аромат.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный утенокA</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="935926882" available="true">
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный утенокA</article><stock_quantity>0</stock_quantity></offer>
+  <offer id="935926882" available="false">
     <url>https://polineo.in.ua/ua/p935926882-stiker-chistoti-tualetnij.html</url>
     <price>106.68</price>
     <currencyId>UAH</currencyId>
@@ -53199,8 +53199,8 @@ FROSCH видаляє природним способом відкладення
     <name>Стикер чистоти Туалетний каченя Океанський оазис 3 шт.</name>
     <vendorCode>Туалетный утенокB</vendorCode>
     <description>Туалетне каченя Стикер чистоти — безкорпусний засіб для догляду за унітазом, який зручно та легко кріпиться на його стінці.  Не потрібно замінювати й торкатися брудних блоків!  Звивки чистоти та гігієни 4 в 1: з вибілювальним компонентом, бореться з вогнищами скупчення мікробів, захищає від вапняного нальоту, до 550 змивань.  Одного стикера вистачає на 100 змивань.  Стикер повністю розчиняється у воді.  Чистить і освіжає.  Зручно та гігієнічно.  Приємний аромат.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный утенокB</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="935930263" available="true">
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный утенокB</article><stock_quantity>0</stock_quantity></offer>
+  <offer id="935930263" available="false">
     <url>https://polineo.in.ua/ua/p935930263-zasib-dlya-chischennya.html</url>
     <price>232.18</price>
     <currencyId>UAH</currencyId>
@@ -53211,7 +53211,7 @@ FROSCH видаляє природним способом відкладення
     <name>Засіб для чищення унітазів Туалетний каченя Гігієна та білизна з цитрусовим ароматом 900 мл</name>
     <vendorCode>Туалетный утенокC</vendorCode>
     <description>Засіб для миття унітазів 5 в 1. Гігієна та білизна. Вбиває 99,9% мікробів, максимальне очищення. Видаляє наліт і іржу, усуває неприємні запахи. Дезінфікуючий ефект, свіжий аромат, легко потрапляє під ободок. Економічний. Завдяки унікальній формі горлечка Туалетний каченя краще потрапляє у важкодоступні місця скупчення бактерій під обідком унітазу. Спеціальна конструкція ковпачка не дозволяє дітям відкривати упаковку.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный утенокC</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный утенокC</article><stock_quantity>0</stock_quantity></offer>
   <offer id="935932181" available="false">
     <url>https://polineo.in.ua/ua/p935932181-zasib-tualetne-kachenya.html</url>
     <price>184.49</price>
@@ -53224,7 +53224,7 @@ FROSCH видаляє природним способом відкладення
     <vendorCode>Туалетный утенокD</vendorCode>
     <description>Засоби для миття унітазів Туалетний каченя ефективно справляються з забрудненнями навіть у важкодоступних місцях - під обідком унітазу, знищують 99,9% мікробів, видаляють вапняний наліт і іржу, залишають після себе свіжий аромат.</description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный утенокD</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="935942798" available="true">
+  <offer id="935942798" available="false">
     <url>https://polineo.in.ua/ua/p935942798-stiker-chistoti-tualetnij.html</url>
     <price>106.68</price>
     <currencyId>UAH</currencyId>
@@ -53235,7 +53235,7 @@ FROSCH видаляє природним способом відкладення
     <name>Стикер чистоти Туалетний Каченя лайм з хлор-актив 3 шт./пач.</name>
     <vendorCode>Туалетный УтенокE</vendorCode>
     <description>Туалетний каченя Стикер чистоти — безкорпусний засіб для догляду за унітазом, який зручно та легко кріпиться на його стінці.  Не потрібно замінювати й торкатися брудних блоків!  Звивки чистоти та гігієни 4 в 1: з вибілювальним компонентом, бореться з вогнищами скупчення мікробів, захищає від вапняного нальоту, до 550 змивань.  Одного стикера вистачає на 100 змивань.  Стикер повністю розчиняється у воді.  Чистить і освіжає.  Зручно та гігієнічно.  Приємний аромат.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный УтенокE</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Туалетный УтенокE</article><stock_quantity>0</stock_quantity></offer>
   <offer id="936070122" available="true">
     <url>https://polineo.in.ua/ua/p936070122-zasib-frosch-dlya.html</url>
     <price>286.14</price>
