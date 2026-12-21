@@ -27797,7 +27797,7 @@ pH - 10,4 ± 1
 Довжина, см: 55</description>
     <param name="Тип">Скребок</param>
   <param name="Колір">Комбінований</param><param name="Розмір">55 см</param><article>MYE507</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="583391105" available="true">
+  <offer id="583391105" available="false">
     <url>https://polineo.in.ua/ua/p583391105-styazhka-skvidzh-dlya.html</url>
     <price>603.66</price>
     <currencyId>UAH</currencyId>
@@ -27831,7 +27831,7 @@ pH - 10,4 ± 1
  </description>
     <param name="Тип">Скребок</param>
     <param name="Тип ручки">цілісна</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">75 см</param><article>MYE506</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">75 см</param><article>MYE506</article><stock_quantity>0</stock_quantity></offer>
   <offer id="583394809" available="true">
     <url>https://polineo.in.ua/ua/p583394809-rukoyatka-alyuminiyeva-teleskopichna.html</url>
     <price>3250.45</price>
@@ -113665,7 +113665,7 @@ X-Treme Sled стильний бар-стілець. Дуже зручний у 
     <param name="Форма">Прямокутна</param>
     <param name="Ширина" unit="см">20</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>5549</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1630167283" available="true">
+  <offer id="1630167283" available="false">
     <url>https://polineo.in.ua/ua/p1630167283-taburet-step-shodinkoyu.html</url>
     <price>1106.91</price>
     <currencyId>UAH</currencyId>
@@ -113695,7 +113695,7 @@ X-Treme Sled стильний бар-стілець. Дуже зручний у 
     <param name="Колір">Білий</param>
     <param name="Колір (відтінок) меблів">Білий</param>
     <param name="Ширина " unit="мм">470</param>
-  <param name="Розмір">-</param><article>5316</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>5316</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1630167284" available="false">
     <url>https://polineo.in.ua/ua/p1630167284-tortivnitsya-d285-bila.html</url>
     <price>439.25</price>
@@ -131090,7 +131090,7 @@ Hozelock — інноваційна компанія, перша у світі, 
     <param name="Стан">Новий</param>
     <param name="Ширина " unit="мм">485</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>10855</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1630169647" available="true">
+  <offer id="1630169647" available="false">
     <url>https://polineo.in.ua/ua/p1630169647-taburet-step-stupenkoj.html</url>
     <price>1410.62</price>
     <currencyId>UAH</currencyId>
@@ -131120,7 +131120,7 @@ Hozelock — інноваційна компанія, перша у світі, 
     <param name="Сидіння">пластик</param>
     <param name="Стан">Новий</param>
     <param name="Ширина " unit="мм">475</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>10856</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>10856</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1630169648" available="false">
     <url>https://polineo.in.ua/ua/p1630169648-tortivnitsya-d285-sira.html</url>
     <price>474.39</price>
@@ -156625,9 +156625,9 @@ ABS-пластик
     <param name="Матеріал">Нержавіюча сталь</param>
     <param name="Колір">Сріблястий</param>
   <param name="Розмір">-</param><article>PW-808-BSS50</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2211645798" available="false">
+  <offer id="2211645798" available="true">
     <url>https://polineo.in.ua/ua/p2211645798-zasib-urinex-mijnij.html</url>
-    <price>422.94</price>
+    <price>458.08</price>
     <currencyId>UAH</currencyId>
     <categoryId>21342024</categoryId>
     <picture>https://images.prom.ua/5816006117_zasib-urinex-mijnij.jpg</picture>
@@ -156671,7 +156671,7 @@ Urinex не можна використовувати для чищення кр
 	Німеччина
 </description>
     <param name="Об`єм" unit="мл">1000</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>100307-001-999</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>100307-001-999</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2211756203" available="true">
     <url>https://polineo.in.ua/ua/p2211756203-dispenser-dlya-tualetnogo.html</url>
     <price>726.65</price>
@@ -184968,7 +184968,7 @@ T7 - Midsize Coreless System
 Довжина, см: 40
 </description>
   <param name="Колір">Комбінований</param><param name="Розмір">40 см</param><article>LY682</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2912135452" available="true">
+  <offer id="2912135452" available="false">
     <url>https://polineo.in.ua/ua/p2912135452-styazhka-skvidzh-dlya.html</url>
     <price>237.20</price>
     <currencyId>UAH</currencyId>
@@ -185006,7 +185006,7 @@ T7 - Midsize Coreless System
 Довжина, см: 55</description>
     <param name="Тип">Скребок</param>
     <param name="Тип ручки">цілісна</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">55 см</param><article>PY529</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">55 см</param><article>PY529</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2914558457" available="true">
     <url>https://polineo.in.ua/ua/p2914558457-shvabra-dlya-mittya.html</url>
     <price>855.91</price>
@@ -185254,7 +185254,7 @@ T7 - Midsize Coreless System
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>25515040</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2919327825" available="true">
     <url>https://polineo.in.ua/ua/p2919327825-schitka-dlya-mittya.html</url>
-    <price>3702.25</price>
+    <price>3514.00</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7068522151_schitka-dlya-mittya.jpg</picture>
@@ -202339,7 +202339,7 @@ Ecolabel - Європейське екологічне маркування Euro
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>M-790</article><stock_quantity>50</stock_quantity></offer>
   <offer id="3123343585" available="true">
     <url>https://polineo.in.ua/ua/p3123343585-nabir-dlya-pribirannya.html</url>
-    <price>878.50</price>
+    <price>1204.80</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341961</categoryId>
     <picture>https://images.prom.ua/7557391426_nabir-dlya-pribirannya.jpg</picture>
@@ -205387,7 +205387,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <stock_quantity>50</stock_quantity><vendor>No Brand</vendor><article>POL-3270106441</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
-  <offer id="3272836972" available="true">
+  <offer id="3272836972" available="false">
     <url>https://polineo.in.ua/ua/p3272836972-schitka-dlya-mittya.html</url>
     <price>5961.25</price>
     <currencyId>UAH</currencyId>
@@ -205427,7 +205427,7 @@ Vialli S9B — компактний настінний дозатор для р�
 Підходить для домашнього та професійного використання
 
 </description>
-  <stock_quantity>50</stock_quantity><vendor>No Brand</vendor><article>POL-3272836972</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <stock_quantity>0</stock_quantity><vendor>No Brand</vendor><article>POL-3272836972</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
   <offer id="3278030726" available="true">
@@ -208020,7 +208020,7 @@ Vialli S9B — компактний настінний дозатор для р�
   <stock_quantity>50</stock_quantity><article>POL-3312451782</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
-  <offer id="3315511367" available="true">
+  <offer id="3315511367" available="false">
     <url>https://polineo.in.ua/ua/p3315511367-teleskopichna-alyuminiyeva-rukoyatka.html</url>
     <price>4141.50</price>
     <currencyId>UAH</currencyId>
@@ -208121,7 +208121,7 @@ UCTEM 6 м — універсальна телескопічна штанга д
     <param name="Телескопическая штанга" unit="">Да</param>
     <param name="Матеріал" unit="">Алюминий</param>
     <param name="Страна происхождения" unit="">Турция</param>
-  <stock_quantity>50</stock_quantity><article>POL-3315511367</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
+  <stock_quantity>0</stock_quantity><article>POL-3315511367</article><param name="Колір">комбінований/в асортименті</param><param name="Розмір">без розміру</param></offer>
 
 
   </offers>
