@@ -88607,7 +88607,7 @@ pH - 4
   <param name="Розмір">-</param><article>4644</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1630165703" available="true">
     <url>https://polineo.in.ua/ua/p1630165703-kanistra-prozora-shtab.html</url>
-    <price>786.89</price>
+    <price>569.77</price>
     <currencyId>UAH</currencyId>
     <categoryId>108442766</categoryId>
     <picture>https://images.prom.ua/5493571908_kanistra-20-l.jpg</picture>
@@ -138055,7 +138055,7 @@ Campi Blue з морським ароматом — це концентрат д
     <param name="Матеріал">Пластик</param>
     <param name="Колір">Білий</param>
   <param name="Розмір">-</param><article>B8C</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1702255067" available="true">
+  <offer id="1702255067" available="false">
     <url>https://polineo.in.ua/ua/p1702255067-vidro-dlya-pribirannya.html</url>
     <price>3669.62</price>
     <currencyId>UAH</currencyId>
@@ -138086,7 +138086,7 @@ Campi Blue з морським ароматом — це концентрат д
     <param name="Матеріал">Пластик</param>
     <param name="Колір">Зелений</param>
     <param name="Объем, л" unit="">30</param>
-  <vendor>No Brand</vendor><param name="Розмір">-</param><article>VS801FGr</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Розмір">-</param><article>VS801FGr</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1720642160" available="false">
     <url>https://polineo.in.ua/ua/p1720642160-mistkist-5000-vertikalna.html</url>
     <price>35087.29</price>
@@ -166849,7 +166849,7 @@ o   Країна  ТМ "Apex" — Італія
     <param name="Об`єм" unit="л">5</param>
     <param name="Матеріал">Сталь</param>
   <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>0102</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2429380553" available="true">
+  <offer id="2429380553" available="false">
     <url>https://polineo.in.ua/ua/p2429380553-vidro-neirzhavkoyi-stali.html</url>
     <price>1234.92</price>
     <currencyId>UAH</currencyId>
@@ -166871,7 +166871,7 @@ o   Країна  ТМ "Apex" — Італія
     <param name="Діаметр" unit="мм">205</param>
     <param name="Висота" unit="мм">355</param>
     <param name="Тип" unit="">Урна</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>0104</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>0104</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2429381908" available="true">
     <url>https://polineo.in.ua/ua/p2429381908-vidro-nerzhaviyuchoyi-stali.html</url>
     <price>1475.88</price>
@@ -202565,7 +202565,7 @@ Ecolabel - Європейське екологічне маркування Euro
     <param name="Довжина ручки" unit="см">116</param>
     <param name="Матеріал насадки">Мікрофібра</param>
   <param name="Розмір">-</param><article>Z275</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="3125168354" available="true">
+  <offer id="3125168354" available="false">
     <url>https://polineo.in.ua/ua/p3125168354-kontejner-gelem-150g.html</url>
     <price>468.12</price>
     <currencyId>UAH</currencyId>
@@ -202577,7 +202577,7 @@ Ecolabel - Європейське екологічне маркування Euro
     <vendor>Sano</vendor>
     <vendorCode>Sano\ 55720</vendorCode>
     <description>Засіб для миття та дезінфекції унітазу Sano. Автоматично спрацьовує при кожному зливі води. Встановлюється в кутку зливного бачка унітазу. Для забезпечення максимального ефекту рекомендується перед початком використання засобу вимити унітаз. Чистить, надає блиск, має гігієнічні властивості. Поширює приємний запах. Забарвлює воду в синій колір. Запобігає виникненню накипу і іржі на стінках унітазу. Економічний у застосуванні. До 1500 зливів.</description>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Sano\ 55720</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Sano\ 55720</article><stock_quantity>0</stock_quantity></offer>
   <offer id="3125559467" available="false">
     <url>https://polineo.in.ua/ua/p3125559467-kij-stalevij-pofarbovanij.html</url>
     <price>613.70</price>
