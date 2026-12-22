@@ -23411,7 +23411,7 @@ Tовщина корпусу — 1,5 мм
     <param name="Цвет / Покрытие" unit="">Оранжевый</param>
     <param name="Размеры, мм" unit="">485x120x120 мм</param>
   <param name="Розмір">-</param><article>654AR</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533724132" available="true">
+  <offer id="533724132" available="false">
     <url>https://polineo.in.ua/ua/p533724132-reagent-dlya-nizhnogo.html</url>
     <price>662.64</price>
     <currencyId>UAH</currencyId>
@@ -23433,7 +23433,7 @@ Tовщина корпусу — 1,5 мм
 </description>
     <param name="Вес (кг)" unit="">1</param>
     <param name="Призначення" unit="">для нижнего бака биотуалета</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Masking Fragrance</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Masking Fragrance</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533724133" available="false">
     <url>https://polineo.in.ua/ua/p533724133-susharka-dlya-ruk.html</url>
     <price>13178.76</price>
