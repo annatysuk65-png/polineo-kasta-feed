@@ -13187,7 +13187,7 @@ pH - 8,4 ± 1
     <param name="Длина, см" unit="">40,60,80,100 см</param>
     <param name="Матеріал" unit="">Акрил</param>
   <vendor>No Brand</vendor><param name="Розмір">40 см</param><article>0141</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="533722354" available="true">
+  <offer id="533722354" available="false">
     <url>https://polineo.in.ua/ua/p533722354-trimach-tualetnogo-paperu.html</url>
     <price>3234.14</price>
     <currencyId>UAH</currencyId>
@@ -13219,7 +13219,7 @@ pH - 8,4 ± 1
     <param name="Материал корпуса" unit="">Белый металл</param>
     <param name="Наличие ключа " unit="">Да</param>
     <param name="Тип используемых полотенец" unit="">Стандарт</param>
-  <param name="Розмір">-</param><article>PR0784</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>PR0784</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533722356" available="true">
     <url>https://polineo.in.ua/ua/p533722356-dozator-ridkogo-mila.html</url>
     <price>1621.46</price>
