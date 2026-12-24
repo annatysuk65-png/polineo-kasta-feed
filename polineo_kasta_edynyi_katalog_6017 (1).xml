@@ -70416,7 +70416,7 @@ pH - 7,8±1
 Країна-виробник - Італія
 </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">40см</param><article>0868 U</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1365074625" available="true">
+  <offer id="1365074625" available="false">
     <url>https://polineo.in.ua/ua/p1365074625-mop-soft-band.html</url>
     <price>750.49</price>
     <currencyId>UAH</currencyId>
@@ -70439,7 +70439,7 @@ pH - 7,8±1
 </description>
     <param name="Матеріал" unit="">Микрофибра</param>
     <param name="Тип" unit="">Тряпка</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35см</param><article>A510V</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35см</param><article>A510V</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1365093162" available="false">
     <url>https://polineo.in.ua/ua/p1365093162-mop-soft-striat.html</url>
     <price>488.20</price>
@@ -78903,7 +78903,7 @@ pH 4
     <param name="Артикул" unit="">MF-55-EXT</param>
     <param name="Призначення" unit="">Сгонка для пола со стальным держателем с хомутом, без ручки</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">45см</param><article>11222</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1448176386" available="true">
+  <offer id="1448176386" available="false">
     <url>https://polineo.in.ua/ua/p1448176386-zgin-dlya-pidlogi.html</url>
     <price>1211.08</price>
     <currencyId>UAH</currencyId>
@@ -78931,7 +78931,7 @@ pH 4
 Італія</description>
     <param name="Артикул" unit="">MF-55-EXT</param>
     <param name="Призначення" unit="">Сгонка для пола со стальным держателем с хомутом, без ручки</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">55см</param><article>11223</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">55см</param><article>11223</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1448279697" available="false">
     <url>https://polineo.in.ua/ua/p1448279697-rukavichki-oglyadovi-nitrilovi.html</url>
     <price>259.79</price>
