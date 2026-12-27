@@ -61583,7 +61583,7 @@ Tовщина корпусу — 1,5 мм
   <param name="Розмір">-</param><article>M09A</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1254235039" available="true">
     <url>https://polineo.in.ua/ua/p1254235039-komplekt-shvabra-vidro.html</url>
-    <price>1587.58</price>
+    <price>1469.61</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341959</categoryId>
     <picture>https://images.prom.ua/905595359_komplekt-shvabra-.jpg</picture>
@@ -183339,9 +183339,9 @@ W3- Протиральні матеріали у коробі з відбірк�
     <param name="Длина, см" unit="">35</param>
     <param name="Матеріал" unit="">Пластик АВС</param>
   <param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>UTP032</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2896230601" available="false">
+  <offer id="2896230601" available="true">
     <url>https://polineo.in.ua/ua/p2896230601-styazhka-skvidzh-dlya.html</url>
-    <price>200.80</price>
+    <price>313.75</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341966</categoryId>
     <picture>https://images.prom.ua/7058882862_styazhka-skvidzh-dlya.jpg</picture>
@@ -183392,7 +183392,7 @@ W3- Протиральні матеріали у коробі з відбірк�
 Довжина, см: 45</description>
     <param name="Тип">Скребок</param>
     <param name="Тип ручки">цілісна</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>PY528</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">45 см</param><article>PY528</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2900687814" available="true">
     <url>https://polineo.in.ua/ua/p2900687814-lodorub-150-100.html</url>
     <price>459.33</price>
@@ -184901,7 +184901,7 @@ T7 - Midsize Coreless System
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">35 см</param><article>281246248516</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2912116848" available="true">
     <url>https://polineo.in.ua/ua/p2912116848-styazhka-skvidzh-dlya.html</url>
-    <price>220.88</price>
+    <price>320.03</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341966</categoryId>
     <picture>https://images.prom.ua/7058863247_styazhka-skvidzh-dlya.jpg</picture>
@@ -184934,7 +184934,7 @@ T7 - Midsize Coreless System
   <param name="Колір">Комбінований</param><param name="Розмір">55 см</param><article>LY683</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2912122134" available="true">
     <url>https://polineo.in.ua/ua/p2912122134-styazhka-skvidzh-dlya.html</url>
-    <price>200.80</price>
+    <price>272.34</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341966</categoryId>
     <picture>https://images.prom.ua/7058866029_styazhka-skvidzh-dlya.jpg</picture>
@@ -184968,9 +184968,9 @@ T7 - Midsize Coreless System
 Довжина, см: 40
 </description>
   <param name="Колір">Комбінований</param><param name="Розмір">40 см</param><article>LY682</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2912135452" available="false">
+  <offer id="2912135452" available="true">
     <url>https://polineo.in.ua/ua/p2912135452-styazhka-skvidzh-dlya.html</url>
-    <price>237.20</price>
+    <price>351.40</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341966</categoryId>
     <picture>https://images.prom.ua/7058886186_styazhka-skvidzh-dlya.jpg</picture>
@@ -185006,7 +185006,7 @@ T7 - Midsize Coreless System
 Довжина, см: 55</description>
     <param name="Тип">Скребок</param>
     <param name="Тип ручки">цілісна</param>
-  <param name="Колір">Комбінований</param><param name="Розмір">55 см</param><article>PY529</article><stock_quantity>0</stock_quantity></offer>
+  <param name="Колір">Комбінований</param><param name="Розмір">55 см</param><article>PY529</article><stock_quantity>50</stock_quantity></offer>
   <offer id="2914558457" available="true">
     <url>https://polineo.in.ua/ua/p2914558457-shvabra-dlya-mittya.html</url>
     <price>855.91</price>
@@ -207289,7 +207289,7 @@ Vialli S9B — компактний настінний дозатор для р�
 
   <offer id="3306867819" available="true">
     <url>https://polineo.in.ua/ua/p3306867819-styazhka-plastikova-dlya.html</url>
-    <price>325.05</price>
+    <price>351.40</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341958</categoryId>
     <picture>https://images.prom.ua/7961710237_styazhka-plastikova-dlya.jpg</picture>
