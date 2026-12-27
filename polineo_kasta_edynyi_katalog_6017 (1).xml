@@ -133745,9 +133745,9 @@ Hozelock — інноваційна компанія, перша у світі, 
     <param name="Колір">Блакитний</param>
     <param name="Ширина" unit="мм">112</param>
   <param name="Розмір">-</param><article>12495</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1651731703" available="true">
+  <offer id="1651731703" available="false">
     <url>https://polineo.in.ua/ua/p1651731703-zasib-dlya-biotualetiv.html</url>
-    <price>545.93</price>
+    <price>601.15</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341996</categoryId>
     <picture>https://images.prom.ua/3895145684_zasib-dlya-biotualetiv.jpg</picture>
@@ -133773,7 +133773,7 @@ Hozelock — інноваційна компанія, перша у світі, 
     <param name="Об'єм банки" unit="л">2</param>
     <param name="Тип витратного матеріалу">Рідина</param>
     <param name="Упаковка">Пластикова банка</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Campi Inblue</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Campi Inblue</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1658434222" available="false">
     <url>https://polineo.in.ua/ua/p1658434222-emkist-100-vertikalna.html</url>
     <price>3407.33</price>
@@ -137265,9 +137265,9 @@ Hozelock — інноваційна компанія, перша у світі, 
 
 Розміри (ширина, довжина, висота), мм: 25*100</description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>P108</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1682497304" available="false">
+  <offer id="1682497304" available="true">
     <url>https://polineo.in.ua/ua/p1682497304-zasib-dlya-biotualetiv.html</url>
-    <price>545.93</price>
+    <price>601.15</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341996</categoryId>
     <picture>https://images.prom.ua/3996059272_zasib-dlya-biotualetiv.jpg</picture>
@@ -137302,7 +137302,7 @@ Hozelock — інноваційна компанія, перша у світі, 
     <param name="Об'єм банки" unit="л">2</param>
     <param name="Тип витратного матеріалу">Рідина</param>
     <param name="Упаковка">Пластикова банка</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Campi Green</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Campi Green</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1682649846" available="true">
     <url>https://polineo.in.ua/ua/p1682649846-shvabra-rozpilyuvachem-spray.html</url>
     <price>1488.43</price>
@@ -137350,7 +137350,7 @@ Hozelock — інноваційна компанія, перша у світі, 
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>ASM302</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1682654125" available="true">
     <url>https://polineo.in.ua/ua/p1682654125-zasib-dlya-biotualetiv.html</url>
-    <price>545.93</price>
+    <price>601.15</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341996</categoryId>
     <picture>https://images.prom.ua/3996058598_zasib-dlya-biotualetiv.jpg</picture>
@@ -137397,7 +137397,7 @@ Hozelock — інноваційна компанія, перша у світі, 
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>CAMPI RED 2L</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1682659421" available="true">
     <url>https://polineo.in.ua/ua/p1682659421-zasib-dlya-biotualetiv.html</url>
-    <price>1347.87</price>
+    <price>1493.45</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341996</categoryId>
     <picture>https://images.prom.ua/3996593619_zasib-dlya-biotualetiv.jpg</picture>
@@ -137442,7 +137442,7 @@ Hozelock — інноваційна компанія, перша у світі, 
     <param name="Тип витратного матеріалу">Рідина</param>
     <param name="Упаковка">Пластикова банка</param>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>CAMPI RED 5L</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="1682663011" available="false">
+  <offer id="1682663011" available="true">
     <url>https://polineo.in.ua/ua/p1682663011-zasib-dlya-biotualetiv.html</url>
     <price>1493.45</price>
     <currencyId>UAH</currencyId>
@@ -137487,10 +137487,10 @@ Hozelock — інноваційна компанія, перша у світі, 
     <param name="Об'єм банки" unit="л">5</param>
     <param name="Тип витратного матеріалу">Рідина</param>
     <param name="Упаковка">Пластикова банка</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>CAMPI GREEN 5L</article><stock_quantity>0</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>CAMPI GREEN 5L</article><stock_quantity>50</stock_quantity></offer>
   <offer id="1682821824" available="true">
     <url>https://polineo.in.ua/ua/p1682821824-kontsentrat-dlya-biotualetiv.html</url>
-    <price>545.93</price>
+    <price>601.15</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341996</categoryId>
     <picture>https://images.prom.ua/3997156109_kontsentrat-dlya-biotualetiv.jpg</picture>
