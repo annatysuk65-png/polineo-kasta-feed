@@ -184375,7 +184375,7 @@ T7 - Midsize Coreless System
 	Об `єм 12 кг Склад &amp;lt;5%: полікарбоксилати, антискаланти, гідроксид натрію; 5-15%: ізопропіловий спирт; 15-30%: комплексоутворювачі. Додаткові компоненти: стабілізатори, консерванти. Не містить сполук фосфору. Розведення розведення (насос-дозатор) згідно з таблицею: Твердість води у французьких градусах — кількість на 1 л води: м`яка 0-15° F — 2 мл; середня 15-25° F — 2,5 мл; вище 25° F — 3 мл. pH 11,2±1 Аромат немає Країна-виробник Італія
 </description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>D.LB.3007 6кг</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2903225435" available="true">
+  <offer id="2903225435" available="false">
     <url>https://polineo.in.ua/ua/p2903225435-sil-harchova-pomel.html</url>
     <price>665.15</price>
     <currencyId>UAH</currencyId>
@@ -184386,7 +184386,7 @@ T7 - Midsize Coreless System
     <name>Сіль харчова помел № 1 в мішках по 25кг</name>
     <vendorCode>Сіль</vendorCode>
     <description>Сіль харчова помел № 1 в мішках по 25кг ( Доставка на суму від 5000 грн) 11 мешков</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Сіль</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>Сіль</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2903373074" available="true">
     <url>https://polineo.in.ua/ua/p2903373074-opoliskuvach-dlya-konvektomativ.html</url>
     <price>2590.32</price>
