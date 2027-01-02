@@ -26118,7 +26118,7 @@ pH - 2,3 ± 1
     <param name="Артикул" unit="">1900</param>
     <param name="Материал корпуса" unit="">Пластик</param>
   <vendor>No Brand</vendor><param name="Розмір">-</param><article>1900</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="533724414" available="true">
+  <offer id="533724414" available="false">
     <url>https://polineo.in.ua/ua/p533724414-kij-alyuminiyevij-teleskopichnij.html</url>
     <price>5773.00</price>
     <currencyId>UAH</currencyId>
@@ -26143,7 +26143,7 @@ pH - 2,3 ± 1
     <param name="Количество в упаковке, шт" unit="">6</param>
     <param name="Матеріал" unit="">Алюминий</param>
     <param name="Страна происхождения" unit="">Италия</param>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">9м</param><article>FRA-11531</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">9м</param><article>FRA-11531</article><stock_quantity>0</stock_quantity></offer>
   <offer id="533724416" available="false">
     <url>https://polineo.in.ua/ua/p533724416-mop-zapaska-60sm.html</url>
     <price>596.13</price>
@@ -49607,7 +49607,7 @@ pH - 9
 
 Ручка алюмінієва з накруткою. Довжина 130 см. Для основи на 40 і 50 см.</description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">130 см</param><article>ALS286</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="905710894" available="true">
+  <offer id="905710894" available="false">
     <url>https://polineo.in.ua/ua/p905710894-tus283-kij-alyuminiyevij.html</url>
     <price>6249.90</price>
     <currencyId>UAH</currencyId>
@@ -49621,7 +49621,7 @@ pH - 9
 Телескопічний алюмінієвий кий для миття вікон виконаний з легкого матеріалу - алюмінію, не іржавіє і легкий у використанні. Дозволяє мити високі фасади без використання сходів. Кий може складатися з двох або трьох частин, він може бути різної довжини. З допомогою пластикових фіксаторів може бути підібрана відповідна висота. 
 Довжина алюмінієвої рукоятки: 3 по 300 = 900 див. 
 Використовується: В закладах харчування, медичних закладах. громадських місцях і на промислових об'єктах.</description>
-  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">9 м</param><article>TUS283</article><stock_quantity>50</stock_quantity></offer>
+  <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">9 м</param><article>TUS283</article><stock_quantity>0</stock_quantity></offer>
   <offer id="905713292" available="false">
     <url>https://polineo.in.ua/ua/p905713292-tus284-kij-alyuminiyevij.html</url>
     <price>8408.50</price>
@@ -53884,7 +53884,7 @@ FROSCH видаляє природним способом відкладення
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>CBTV-000</article><stock_quantity>50</stock_quantity></offer>
   <offer id="939108148" available="true">
     <url>https://polineo.in.ua/ua/p939108148-nftv-000-pilka.html</url>
-    <price>5.02</price>
+    <price>10.04</price>
     <currencyId>UAH</currencyId>
     <categoryId>50921158</categoryId>
     <picture>https://images.prom.ua/1703489920_nftv-000-pilka-v.jpg</picture>
@@ -53970,7 +53970,7 @@ FROSCH видаляє природним способом відкладення
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>PATV-001</article><stock_quantity>50</stock_quantity></offer>
   <offer id="939514426" available="true">
     <url>https://polineo.in.ua/ua/p939514426-nftv-001-pilka.html</url>
-    <price>2.51</price>
+    <price>7.53</price>
     <currencyId>UAH</currencyId>
     <categoryId>50921158</categoryId>
     <picture>https://images.prom.ua/1715013125_nftv-001-pilka-v.jpg</picture>
@@ -54047,7 +54047,7 @@ FROSCH видаляє природним способом відкладення
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>PFTV-000L</article><stock_quantity>50</stock_quantity></offer>
 <offer id="942146248" available="true">
     <url>https://polineo.in.ua/ua/p942146248-pftv-001l-pilka.html</url>
-    <price>7.53</price>
+    <price>11.30</price>
     <currencyId>UAH</currencyId>
     <categoryId>50921158</categoryId>
     <picture>https://images.prom.ua/1715015106_pftv-001l-pilka-poliruvalnik-3.jpg</picture>
@@ -54110,7 +54110,7 @@ FROSCH видаляє природним способом відкладення
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>PATV-000L</article><stock_quantity>50</stock_quantity></offer>
   <offer id="942291530" available="true">
     <url>https://polineo.in.ua/ua/p942291530-nftv-000l-pilka.html</url>
-    <price>5.02</price>
+    <price>11.30</price>
     <currencyId>UAH</currencyId>
     <categoryId>50921158</categoryId>
     <picture>https://images.prom.ua/1714986740_nftv-000l-pilka-v.jpg</picture>
@@ -55391,7 +55391,7 @@ Tовщина корпусу — 1,5 мм
   <param name="Розмір">-</param><article>0290B</article><stock_quantity>0</stock_quantity></offer>
   <offer id="989744960" available="true">
     <url>https://polineo.in.ua/ua/p989744960-1100-dozator-ridkogo.html</url>
-    <price>1242.45</price>
+    <price>991.45</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341986</categoryId>
     <picture>https://images.prom.ua/1840592019_1100-s-dozator.jpg</picture>
@@ -94266,7 +94266,7 @@ pH - 4
     <param name="Форма сидіння" unit="">прямоугольная</param>
     <param name="Ширина стільця" unit="мм">530</param>
   <param name="Розмір">-</param><article>2484</article><stock_quantity>0</stock_quantity></offer>
-  <offer id="1630166062" available="true">
+  <offer id="1630166062" available="false">
     <url>https://polineo.in.ua/ua/p1630166062-kontejner-fresh-box.html</url>
     <price>1179.70</price>
     <currencyId>UAH</currencyId>
@@ -94307,7 +94307,7 @@ pH - 4
     <param name="Зберігання в морозильній камері">Так</param>
     <param name="Зберігання в холодильнику">Так</param>
     <param name="Колір">Прозорий</param>
-  <param name="Розмір">-</param><article>5224</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Розмір">-</param><article>5224</article><stock_quantity>0</stock_quantity></offer>
   <offer id="1630166063" available="false">
     <url>https://polineo.in.ua/ua/p1630166063-kontejner-fresh-box.html</url>
     <price>217.12</price>
@@ -167343,7 +167343,7 @@ o   Країна  ТМ "Apex" — Італія
   <param name="Колір">Чорний</param><param name="Розмір">-</param><article>Ажур-черный 0275 В</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2431948852" available="true">
     <url>https://polineo.in.ua/ua/p2431948852-dozator-dlya-mila.html</url>
-    <price>1242.45</price>
+    <price>1085.58</price>
     <currencyId>UAH</currencyId>
     <categoryId>21341986</categoryId>
     <picture>https://images.prom.ua/6862935233_dozator-dlya-mila.jpg</picture>
@@ -185841,7 +185841,7 @@ T7 - Midsize Coreless System
 
 Корпус виготовлений із міцних металевих матеріалів, що забезпечують довговічність, зносостійкість і стійкість до впливу зовнішнього середовища. Регулятор простий у встановленні та зручний в експлуатації, що робить його практичним рішенням для щоденного використання вдома або на дачі.</description>
   <vendor>No Brand</vendor><param name="Колір">Комбінований</param><param name="Розмір">-</param><article>20824</article><stock_quantity>50</stock_quantity></offer>
-  <offer id="2929824139" available="true">
+  <offer id="2929824139" available="false">
     <url>https://polineo.in.ua/ua/p2929824139-kontejner-fresh-box.html</url>
     <price>878.50</price>
     <currencyId>UAH</currencyId>
@@ -185875,7 +185875,7 @@ T7 - Midsize Coreless System
     <sales_notes>мин. партия товара 6 шт.</sales_notes>
     <param name="Матеріал">Поліпропілен</param>
     <param name="Тип">Кришка</param>
-  <param name="Колір">Прозорий</param><param name="Розмір">-</param><article>5217</article><stock_quantity>50</stock_quantity></offer>
+  <param name="Колір">Прозорий</param><param name="Розмір">-</param><article>5217</article><stock_quantity>0</stock_quantity></offer>
   <offer id="2932019791" available="true">
     <url>https://polineo.in.ua/ua/p2932019791-grabli-plastikovi-kvadratnij.html</url>
     <price>234.69</price>
